@@ -1,0 +1,47 @@
+# What to look for. Edit this file to add or change a keyword; no code changes needed.
+#
+# key           stored in matched_keywords and shown on the dashboard
+# pattern       optional regex. Default: the key itself, any case, whole word or phrase, plural "s" allowed,
+#               with spaces matching a hyphen or line break too
+# portal_query  what is typed into GeM's own search. GeM matches ANY word of a phrase, so
+#               "supply chain" returns every bid with "supply" in it. Search the rarest single
+#               word and let the pattern check the full phrase.
+# noise         regex for an engineering, manufacturing or quality-control use of the same letters. A match with this
+#               text beside it, and no security term beside it, is kept but marked "review".
+keywords:
+  - key: SBOM
+    label: Software bill of materials
+    portal_query: SBOM
+    noise: &parts >-
+      \b(drg|drawings?|matl|bhel|ntpc|sqp|din|astm|is\s?\d{3,}|rev\.?\s?\d+|schedule\d*_|fully\s+m\s?/?cd|machined|plate|pipe|shaft|bearing|valve|flange|seal\w*|battery|weld\w*|casting|forging)\b
+  - key: CBOM
+    label: Cryptography bill of materials
+    portal_query: CBOM
+    noise: *parts
+  - key: AIBOM
+    label: AI bill of materials
+    portal_query: AIBOM
+    noise: *parts
+  - key: QBOM
+    label: Quantum bill of materials
+    portal_query: QBOM
+    noise: *parts
+  - key: HBOM
+    label: Hardware bill of materials
+    portal_query: HBOM
+    noise: *parts
+  - key: supply chain
+    label: Supply chain
+    portal_query: chain
+  - key: PQC
+    label: Post-quantum cryptography
+    portal_query: PQC
+    noise: >-
+      \b(drg|drawings?|matl|bhel|ntpc|sqp|spq|din|astm|is\s?\d{3,}|as\s+per\s+pqc|plate|pipe|angle|round|lift|power\s+house|concrete|pavement|cement|weld\w*)\b
+  - key: Quantum Readiness
+    label: Quantum readiness
+    portal_query: quantum
+
+# Any of these near a match means it is a security use, whatever else is nearby.
+security_context: >-
+  \b(software|cyber\w*|security|crypto\w*|quantum|vulnerab\w*|firmware|network|cloud|audit|vapt|cert-in|encryption|sbom|hbom|application|sd[\s-]?wan|data\s+cent(?:re|er))\b

@@ -1,0 +1,385 @@
+{
+ "status": 1,
+ "code": 200,
+ "message": "Success",
+ "response": {
+  "response": {
+   "numFound": 9,
+   "start": 0,
+   "docs": [
+    {
+     "id": "10141770",
+     "b_id": [
+      10141770
+     ],
+     "b_bid_number": [
+      "GEM/2026/B/8253310"
+     ],
+     "b_category_name": [
+      "Repair, Maintenance, and Installation of Plant/ Systems/Equipments (Version 2) - CHP; ROUND THE CLO"
+     ],
+     "bd_category_name": [
+      "Repair, Maintenance, and Installation of Plant/ Systems/Equipments (Version 2) - CHP; ROUND THE CLOCK UNLOADING WORK OF COAL THROUGH WAGON TIPPLER/TRACK HOPPER OF COAL HANDLING PLANT, 2X500 MW, DTPS, ANPARA; as per PQC"
+     ],
+     "ba_official_details_deptName": [
+      "Energy Department Uttar Pradesh"
+     ],
+     "final_start_date_sort": [
+      "2026-11-07T13:37:58Z"
+     ],
+     "final_end_date_sort": [
+      "2026-12-07T14:00:00Z"
+     ],
+     "b_total_quantity": [
+      4
+     ],
+     "b_bid_type": [
+      1
+     ],
+     "b_eval_type": [
+      0
+     ],
+     "b_status": [
+      1
+     ],
+     "b_buyer_status": [
+      1
+     ]
+    },
+    {
+     "id": "10147249",
+     "b_id": [
+      10147249
+     ],
+     "b_bid_number": [
+      "GEM/2026/B/8257889"
+     ],
+     "b_category_name": [
+      "D2A1Z40530_ AA1049355067_ PIPE(SMLS) - 17.1X 3.2 CS SA106 GR B AS BHEL SPEC AS PER BHEL PQC AND SQP"
+     ],
+     "bd_category_name": [
+      "D2A1Z40530_ AA1049355067_ PIPE(SMLS) - 17.1X 3.2 CS SA106 GR B AS BHEL SPEC AS PER BHEL PQC AND SQP"
+     ],
+     "ba_official_details_deptName": [
+      "Department of Heavy Industry"
+     ],
+     "final_start_date_sort": [
+      "2026-11-12T09:50:25Z"
+     ],
+     "final_end_date_sort": [
+      "2026-11-23T10:00:00Z"
+     ],
+     "b_total_quantity": [
+      600
+     ],
+     "b_bid_type": [
+      1
+     ],
+     "b_eval_type": [
+      0
+     ],
+     "b_status": [
+      1
+     ],
+     "b_buyer_status": [
+      2
+     ],
+     "ba_official_details_minName": [
+      "Ministry of Heavy Industries and Public Enterprises"
+     ]
+    },
+    {
+     "id": "10195043",
+     "b_id": [
+      10195043
+     ],
+     "b_bid_number": [
+      "GEM/2026/B/8299253"
+     ],
+     "b_category_name": [
+      "D2A1Z40160_ 1_ HY1011052849_ TUBE CS 48.8 X 3.25 GALV AS PER BHEL SPEC AA10152 AS PER BHEL PQC AND"
+     ],
+     "bd_category_name": [
+      "D2A1Z40160_ 1_ HY1011052849_ TUBE CS 48.8 X 3.25 GALV AS PER BHEL SPEC AA10152 AS PER BHEL PQC AND SQP"
+     ],
+     "ba_official_details_deptName": [
+      "Department of Heavy Industry"
+     ],
+     "final_start_date_sort": [
+      "2026-11-20T15:50:41Z"
+     ],
+     "final_end_date_sort": [
+      "2026-12-07T16:00:00Z"
+     ],
+     "b_total_quantity": [
+      900
+     ],
+     "b_bid_type": [
+      1
+     ],
+     "b_eval_type": [
+      0
+     ],
+     "b_status": [
+      1
+     ],
+     "b_buyer_status": [
+      2
+     ],
+     "ba_official_details_minName": [
+      "Ministry of Heavy Industries and Public Enterprises"
+     ]
+    },
+    {
+     "id": "10216364",
+     "b_id": [
+      10216364
+     ],
+     "b_bid_number": [
+      "GEM/2026/B/8317550"
+     ],
+     "b_category_name": [
+      "D2A1Z40079_ 1_ AA1071055550_ AS PER BHEL AA10755 AS PER BHEL SPQ PQC, D2A1Z40079_ 1_ HY1071155733_ P"
+     ],
+     "bd_category_name": [
+      "D2A1Z40079_ 1_ AA1071055550_ AS PER BHEL AA10755 AS PER BHEL SPQ PQC, D2A1Z40079_ 1_ HY1071155733_ PIPE(SMLS) 60.3X5.54 SS SA312 TP321_ AS PER BHEL AA10755 AS PER BHEL SPQ"
+     ],
+     "ba_official_details_deptName": [
+      "Department of Heavy Industry"
+     ],
+     "final_start_date_sort": [
+      "2026-11-26T11:35:29Z"
+     ],
+     "final_end_date_sort": [
+      "2026-12-10T12:00:00Z"
+     ],
+     "b_total_quantity": [
+      1500
+     ],
+     "b_bid_type": [
+      1
+     ],
+     "b_eval_type": [
+      1
+     ],
+     "b_status": [
+      1
+     ],
+     "b_buyer_status": [
+      1
+     ],
+     "ba_official_details_minName": [
+      "Ministry of Heavy Industries and Public Enterprises"
+     ]
+    },
+    {
+     "id": "10224897",
+     "b_id": [
+      10224897
+     ],
+     "b_bid_number": [
+      "GEM/2026/B/8325035"
+     ],
+     "b_category_name": [
+      "Hiring of Third-Party Inspection Agency - RESIDENT INSPECTION IN INDIA MONTHLY BASIS INSPECTION QTY"
+     ],
+     "bd_category_name": [
+      "Hiring of Third-Party Inspection Agency - RESIDENT INSPECTION IN INDIA MONTHLY BASIS INSPECTION QTY 4; AS PER SOW; AS PER PQC STATED IN SOW"
+     ],
+     "ba_official_details_deptName": [
+      "Department of Defence Production"
+     ],
+     "final_start_date_sort": [
+      "2026-12-02T16:20:43Z"
+     ],
+     "final_end_date_sort": [
+      "2026-12-09T15:00:00Z"
+     ],
+     "b_total_quantity": [
+      2
+     ],
+     "b_bid_type": [
+      1
+     ],
+     "b_eval_type": [
+      0
+     ],
+     "b_status": [
+      1
+     ],
+     "b_buyer_status": [
+      1
+     ],
+     "ba_official_details_minName": [
+      "Ministry of Defence"
+     ]
+    },
+    {
+     "id": "10227406",
+     "b_id": [
+      10227406
+     ],
+     "b_bid_number": [
+      "GEM/2026/B/8327133"
+     ],
+     "b_category_name": [
+      "Repair, Maintenance, and Installation of Plant/ Systems/Equipments (Version 2) - Industry Unit; Pow"
+     ],
+     "bd_category_name": [
+      "Repair, Maintenance, and Installation of Plant/ Systems/Equipments (Version 2) - Industry Unit; Power House Equipment, LIFT; AS PER PQC"
+     ],
+     "ba_official_details_deptName": [
+      "Energy Department Uttar Pradesh"
+     ],
+     "final_start_date_sort": [
+      "2026-11-28T11:55:26Z"
+     ],
+     "final_end_date_sort": [
+      "2026-12-21T12:00:00Z"
+     ],
+     "b_total_quantity": [
+      1
+     ],
+     "b_bid_type": [
+      1
+     ],
+     "b_eval_type": [
+      0
+     ],
+     "b_status": [
+      1
+     ],
+     "b_buyer_status": [
+      1
+     ]
+    },
+    {
+     "id": "10233049",
+     "b_id": [
+      10233049
+     ],
+     "b_bid_number": [
+      "GEM/2026/B/8331806"
+     ],
+     "b_category_name": [
+      "D2A1Z40493_ AA1049457030_ PIPE(EFSW) 355.6X6.35 CS SA672 GRB60 CL22 AS PAER BHEL SPEC AND BHEL SQP"
+     ],
+     "bd_category_name": [
+      "D2A1Z40493_ AA1049457030_ PIPE(EFSW) 355.6X6.35 CS SA672 GRB60 CL22 AS PAER BHEL SPEC AND BHEL SQP PQC"
+     ],
+     "ba_official_details_deptName": [
+      "Department of Heavy Industry"
+     ],
+     "final_start_date_sort": [
+      "2026-11-30T13:58:46Z"
+     ],
+     "final_end_date_sort": [
+      "2026-12-14T14:00:00Z"
+     ],
+     "b_total_quantity": [
+      84
+     ],
+     "b_bid_type": [
+      1
+     ],
+     "b_eval_type": [
+      1
+     ],
+     "b_status": [
+      1
+     ],
+     "b_buyer_status": [
+      2
+     ],
+     "ba_official_details_minName": [
+      "Ministry of Heavy Industries and Public Enterprises"
+     ]
+    },
+    {
+     "id": "10248198",
+     "b_id": [
+      10248198
+     ],
+     "b_bid_number": [
+      "GEM/2026/B/8344998"
+     ],
+     "b_category_name": [
+      "D1A1Z40523_ HY1012570100_ ANGLE 100X100X10 SA/IS2062 E350 GRADE-BR AS PER BHEL SPEC AND AS PER PQC"
+     ],
+     "bd_category_name": [
+      "D1A1Z40523_ HY1012570100_ ANGLE 100X100X10 SA/IS2062 E350 GRADE-BR AS PER BHEL SPEC AND AS PER PQC AND"
+     ],
+     "ba_official_details_deptName": [
+      "Department of Heavy Industry"
+     ],
+     "final_start_date_sort": [
+      "2026-12-03T11:42:35Z"
+     ],
+     "final_end_date_sort": [
+      "2026-12-21T12:00:00Z"
+     ],
+     "b_total_quantity": [
+      14500
+     ],
+     "b_bid_type": [
+      1
+     ],
+     "b_eval_type": [
+      1
+     ],
+     "b_status": [
+      1
+     ],
+     "b_buyer_status": [
+      1
+     ],
+     "ba_official_details_minName": [
+      "Ministry of Heavy Industries and Public Enterprises"
+     ]
+    },
+    {
+     "id": "10310473",
+     "b_id": [
+      10310473
+     ],
+     "b_bid_number": [
+      "GEM/2026/B/8399090"
+     ],
+     "b_category_name": [
+      "E1A1Z40526_AA1060220253_AS ROUND 90 DIN EN 10269 GRPOINT21CRMOV5_7_AS PER BHEL SPEC AS PER BHEL SQP"
+     ],
+     "bd_category_name": [
+      "E1A1Z40526_AA1060220253_AS ROUND 90 DIN EN 10269 GRPOINT21CRMOV5_7_AS PER BHEL SPEC AS PER BHEL SQP AND PQC"
+     ],
+     "ba_official_details_deptName": [
+      "Department of Heavy Industry"
+     ],
+     "final_start_date_sort": [
+      "2026-12-16T10:49:19Z"
+     ],
+     "final_end_date_sort": [
+      "2026-12-30T11:00:00Z"
+     ],
+     "b_total_quantity": [
+      73000
+     ],
+     "b_bid_type": [
+      1
+     ],
+     "b_eval_type": [
+      1
+     ],
+     "b_status": [
+      1
+     ],
+     "b_buyer_status": [
+      0
+     ],
+     "ba_official_details_minName": [
+      "Ministry of Heavy Industries and Public Enterprises"
+     ]
+    }
+   ]
+  }
+ }
+}

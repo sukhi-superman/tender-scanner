@@ -1,0 +1,181 @@
+{
+ "status": 1,
+ "code": 200,
+ "message": "Success",
+ "response": {
+  "response": {
+   "numFound": 4,
+   "start": 0,
+   "docs": [
+    {
+     "id": "9997618",
+     "b_id": [
+      9997618
+     ],
+     "b_bid_number": [
+      "GEM/2026/B/8127908"
+     ],
+     "b_category_name": [
+      "Hiring of Consultants - Milestone/Deliverable Based - Technology Consultants, Management Consultant"
+     ],
+     "bd_category_name": [
+      "Hiring of Consultants - Milestone/Deliverable Based - Technology Consultants, Management Consultants, Functional Consultants; Project Manager Solution Architect Supply Chain / On-ground Lead Business Analyst / Traceability Lead Development / Mobile L.."
+     ],
+     "ba_official_details_deptName": [
+      "NORTH EASTERN REGIONAL AGRICULTURAL MARKETING Corporation Limited"
+     ],
+     "final_start_date_sort": [
+      "2026-10-07T15:12:52Z"
+     ],
+     "final_end_date_sort": [
+      "2026-11-11T16:00:00Z"
+     ],
+     "b_total_quantity": [
+      1
+     ],
+     "b_bid_type": [
+      1
+     ],
+     "b_eval_type": [
+      0
+     ],
+     "b_status": [
+      2
+     ],
+     "b_buyer_status": [
+      3
+     ],
+     "ba_official_details_minName": [
+      "Ministry of Development of North Eastern Region"
+     ]
+    },
+    {
+     "id": "10007780",
+     "b_id": [
+      10007780
+     ],
+     "b_bid_number": [
+      "GEM/2026/B/8136924"
+     ],
+     "b_category_name": [
+      "Custom Bid for Services - Global Supply Chain Management Program"
+     ],
+     "bd_category_name": [
+      "Custom Bid for Services - Global Supply Chain Management Program"
+     ],
+     "ba_official_details_deptName": [
+      "Department of Military Affairs"
+     ],
+     "final_start_date_sort": [
+      "2026-10-09T14:41:06Z"
+     ],
+     "final_end_date_sort": [
+      "2026-10-29T10:00:00Z"
+     ],
+     "b_total_quantity": [
+      1
+     ],
+     "b_bid_type": [
+      1
+     ],
+     "b_eval_type": [
+      0
+     ],
+     "b_status": [
+      1
+     ],
+     "b_buyer_status": [
+      2
+     ],
+     "ba_official_details_minName": [
+      "Ministry of Defence"
+     ]
+    },
+    {
+     "id": "10225978",
+     "b_id": [
+      10225978
+     ],
+     "b_bid_number": [
+      "GEM/2026/B/8325966"
+     ],
+     "b_category_name": [
+      "Manpower Outsourcing Services - Fixed Remuneration - Ayurved Medicine Production; Production Manage"
+     ],
+     "bd_category_name": [
+      "Manpower Outsourcing Services - Fixed Remuneration - Ayurved Medicine Production; Production Manager; M Pharm Or B Pharm (Ayurved), Manpower Outsourcing Services - Fixed Remuneration - Supply Chain Management; Supply Chain Manager; BBA or MBA or Other equivalent Supply Chain Degree"
+     ],
+     "ba_official_details_deptName": [
+      "Health & Family Welfare Department Gujarat"
+     ],
+     "final_start_date_sort": [
+      "2026-11-28T12:56:18Z"
+     ],
+     "final_end_date_sort": [
+      "2026-12-08T13:00:00Z"
+     ],
+     "b_total_quantity": [
+      8
+     ],
+     "b_bid_type": [
+      1
+     ],
+     "b_eval_type": [
+      0
+     ],
+     "b_status": [
+      1
+     ],
+     "b_buyer_status": [
+      1
+     ]
+    },
+    {
+     "id": "10309934",
+     "b_id": [
+      10309934
+     ],
+     "b_bid_number": [
+      "GEM/2026/R/789647"
+     ],
+     "b_category_name": [
+      "Custom Bid for Services - Global Supply Chain Management Program"
+     ],
+     "bd_category_name": [
+      "Custom Bid for Services - Global Supply Chain Management Program"
+     ],
+     "ba_official_details_deptName": [
+      "Department of Military Affairs"
+     ],
+     "final_start_date_sort": [
+      "2026-12-16T20:00:00Z"
+     ],
+     "final_end_date_sort": [
+      "2026-12-23T09:00:00Z"
+     ],
+     "b_total_quantity": [
+      1
+     ],
+     "b_bid_type": [
+      2
+     ],
+     "b_eval_type": [
+      0
+     ],
+     "b_status": [
+      1
+     ],
+     "b_buyer_status": [
+      0
+     ],
+     "ba_official_details_minName": [
+      "Ministry of Defence"
+     ],
+     "b_bid_number_parent": [
+      "GEM/2026/B/8136924"
+     ]
+    }
+   ]
+  }
+ }
+}

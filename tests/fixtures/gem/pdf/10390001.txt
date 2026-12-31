@@ -1,0 +1,1 @@
+Scope of work: the vendor shall provide a Software Bill of Materials (SBOM) for each release.

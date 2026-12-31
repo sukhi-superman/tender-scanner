@@ -1,0 +1,935 @@
+{
+ "generated_at": "2026-12-31T19:00:00+05:30",
+ "keywords": [
+  {
+   "key": "SBOM",
+   "label": "Software bill of materials"
+  },
+  {
+   "key": "CBOM",
+   "label": "Cryptography bill of materials"
+  },
+  {
+   "key": "AIBOM",
+   "label": "AI bill of materials"
+  },
+  {
+   "key": "QBOM",
+   "label": "Quantum bill of materials"
+  },
+  {
+   "key": "HBOM",
+   "label": "Hardware bill of materials"
+  },
+  {
+   "key": "supply chain",
+   "label": "Supply chain"
+  },
+  {
+   "key": "PQC",
+   "label": "Post-quantum cryptography"
+  },
+  {
+   "key": "Quantum Readiness",
+   "label": "Quantum readiness"
+  }
+ ],
+ "tenders": [
+  {
+   "bid_number": "GEM/2026/R/789647",
+   "url": "https://bidplus.gem.gov.in/showradocumentPdf/10309934",
+   "title": "Custom Bid for Services - Global Supply Chain Management Program",
+   "description": "Custom Bid for Services - Global Supply Chain Management Program",
+   "department": "Department of Military Affairs",
+   "ministry": "Ministry of Defence",
+   "quantity": 1,
+   "parent_bid_number": "GEM/2026/B/8136924",
+   "bid_start_date": "2026-12-16T20:00:00+05:30",
+   "bid_end_date": "2026-12-23T09:00:00+05:30",
+   "status": "closed",
+   "gem_stage": "Not evaluated",
+   "matched_keywords": [
+    "supply chain"
+   ],
+   "matched_in": [
+    "title",
+    "description"
+   ],
+   "relevance": "likely",
+   "match_snippet": "Custom Bid for Services - Global Supply Chain Management Program",
+   "first_seen_at": "2026-12-31T19:00:00+05:30",
+   "last_seen_at": "2026-12-31T19:00:00+05:30",
+   "first_seen_run": null
+  },
+  {
+   "bid_number": "GEM/2026/R/780386",
+   "url": "https://bidplus.gem.gov.in/showradocumentPdf/10238602",
+   "title": "CONNECTION PIECE (HW-399.309) -- ITEM AS PER DRG. 01183258210 REV. 00 WITH MATL. AS PER CBOM…",
+   "description": "CONNECTION PIECE (HW-399.309) -- ITEM AS PER DRG. 01183258210 REV. 00 WITH MATL. AS PER CBOM 01183258",
+   "department": "Department of Heavy Industry",
+   "ministry": "Ministry of Heavy Industries and Public Enterprises",
+   "quantity": 20,
+   "parent_bid_number": "GEM/2026/B/8248711",
+   "bid_start_date": "2026-12-02T14:00:00+05:30",
+   "bid_end_date": "2026-12-03T14:00:00+05:30",
+   "status": "closed",
+   "gem_stage": "Not evaluated",
+   "matched_keywords": [
+    "CBOM"
+   ],
+   "matched_in": [
+    "title",
+    "description"
+   ],
+   "relevance": "review",
+   "match_snippet": "…HW-399.309) -- ITEM AS PER DRG. 01183258210 REV. 00 WITH MATL. AS PER CBOM…",
+   "first_seen_at": "2026-12-31T19:00:00+05:30",
+   "last_seen_at": "2026-12-31T19:00:00+05:30",
+   "first_seen_run": null
+  },
+  {
+   "bid_number": "GEM/2026/R/776817",
+   "url": "https://bidplus.gem.gov.in/showradocumentPdf/10214233",
+   "title": "\" 1. -W90310713544-NTPC-CROSS OVER PIPE 800MW: SCOPE OF SUPPLY SHALL BE AS PER DRG. & CBOM NO…",
+   "description": "\" 1. -W90310713544-NTPC-CROSS OVER PIPE 800MW: SCOPE OF SUPPLY SHALL BE AS PER DRG. & CBOM NO 0107133",
+   "department": "Department of Heavy Industry",
+   "ministry": "Ministry of Heavy Industries and Public Enterprises",
+   "quantity": 1,
+   "parent_bid_number": "GEM/2026/B/7742267",
+   "bid_start_date": "2026-11-26T18:00:00+05:30",
+   "bid_end_date": "2026-11-27T18:09:10+05:30",
+   "status": "closed",
+   "gem_stage": "Financial evaluation",
+   "matched_keywords": [
+    "CBOM"
+   ],
+   "matched_in": [
+    "title",
+    "description"
+   ],
+   "relevance": "review",
+   "match_snippet": "…44-NTPC-CROSS OVER PIPE 800MW: SCOPE OF SUPPLY SHALL BE AS PER DRG. & CBOM NO…",
+   "first_seen_at": "2026-12-31T19:00:00+05:30",
+   "last_seen_at": "2026-12-31T19:00:00+05:30",
+   "first_seen_run": null
+  },
+  {
+   "bid_number": "GEM/2026/B/8459568",
+   "url": "https://bidplus.gem.gov.in/showbidDocument/10380389",
+   "title": "CONNECTION PIECE (HW-399.309) -- ITEM AS PER DRG. 01183258210 REV. 00 WITH MATL. AS PER CBOM…",
+   "description": "CONNECTION PIECE (HW-399.309) -- ITEM AS PER DRG. 01183258210 REV. 00 WITH MATL. AS PER CBOM 01183258",
+   "department": "Department of Heavy Industry",
+   "ministry": "Ministry of Heavy Industries and Public Enterprises",
+   "quantity": 20,
+   "parent_bid_number": null,
+   "bid_start_date": "2026-12-31T15:50:18+05:30",
+   "bid_end_date": "2027-01-11T16:00:00+05:30",
+   "status": "active",
+   "gem_stage": "Not evaluated",
+   "matched_keywords": [
+    "CBOM"
+   ],
+   "matched_in": [
+    "title",
+    "description"
+   ],
+   "relevance": "review",
+   "match_snippet": "…HW-399.309) -- ITEM AS PER DRG. 01183258210 REV. 00 WITH MATL. AS PER CBOM…",
+   "first_seen_at": "2026-12-31T19:00:00+05:30",
+   "last_seen_at": "2026-12-31T19:00:00+05:30",
+   "first_seen_run": null
+  },
+  {
+   "bid_number": "GEM/2026/B/8449740",
+   "url": "https://bidplus.gem.gov.in/showbidDocument/10369229",
+   "title": "SHAFT HW602.01 FULLY MCD AS PER DRG.11201058100 REV.01 WITH MATL. AS PER CBOM 11201058100 REV.01…",
+   "description": "SHAFT HW602.01 FULLY MCD AS PER DRG.11201058100 REV.01 WITH MATL. AS PER CBOM 11201058100 REV.01, TURNING PEDESTAL HW609.01 FULLY MCD ITEM AS PER DRG. 21205256100 REV.00 WITH MATL. AS PER CBOM 21205256100 REV.00",
+   "department": "Department of Heavy Industry",
+   "ministry": "Ministry of Heavy Industries and Public Enterprises",
+   "quantity": 20,
+   "parent_bid_number": null,
+   "bid_start_date": "2026-12-29T15:17:25+05:30",
+   "bid_end_date": "2027-01-08T16:00:00+05:30",
+   "status": "active",
+   "gem_stage": "Not evaluated",
+   "matched_keywords": [
+    "CBOM"
+   ],
+   "matched_in": [
+    "title",
+    "description"
+   ],
+   "relevance": "review",
+   "match_snippet": "…FT HW602.01 FULLY MCD AS PER DRG.11201058100 REV.01 WITH MATL. AS PER CBOM 11201058100 REV.01…",
+   "first_seen_at": "2026-12-31T19:00:00+05:30",
+   "last_seen_at": "2026-12-31T19:00:00+05:30",
+   "first_seen_run": null
+  },
+  {
+   "bid_number": "GEM/2026/B/8445782",
+   "url": "https://bidplus.gem.gov.in/showbidDocument/10364653",
+   "title": "ASSEMBLY SUPPORT HW605.09 FULLY MCD AS PER DRG.21203756300 REV.01 WITH MATL. AS PER CBOM…",
+   "description": "ASSEMBLY SUPPORT HW605.09 FULLY MCD AS PER DRG.21203756300 REV.01 WITH MATL. AS PER CBOM 21203756300 REV.02, BRACKET HW605.36 FULLY MCD AS PER DRG.21203756500 REV.01 WITH MATL. AS PER CBOM 21203756500 REV.01",
+   "department": "Department of Heavy Industry",
+   "ministry": "Ministry of Heavy Industries and Public Enterprises",
+   "quantity": 45,
+   "parent_bid_number": null,
+   "bid_start_date": "2026-12-28T16:53:27+05:30",
+   "bid_end_date": "2027-01-07T17:00:00+05:30",
+   "status": "active",
+   "gem_stage": "Not evaluated",
+   "matched_keywords": [
+    "CBOM"
+   ],
+   "matched_in": [
+    "title",
+    "description"
+   ],
+   "relevance": "review",
+   "match_snippet": "…RT HW605.09 FULLY MCD AS PER DRG.21203756300 REV.01 WITH MATL. AS PER CBOM…",
+   "first_seen_at": "2026-12-31T19:00:00+05:30",
+   "last_seen_at": "2026-12-31T19:00:00+05:30",
+   "first_seen_run": null
+  },
+  {
+   "bid_number": "GEM/2026/B/8445029",
+   "url": "https://bidplus.gem.gov.in/showbidDocument/10363800",
+   "title": "TIE ROD HW165.88 FULLY M CD AS PER DRG.31203718800 REV.00 WITH MATL. AS PER CBOM 31203718800…",
+   "description": "ELONGATION HW602.16 FULLY M CD AS PER DRG.31201056160 REV.00 WITH MATL. AS PER CBOM 31201056160 REV.00, ELONGATION L 205 HW602.17 FULLY M CD AS PER DRG.31201056170 REV.00 WITH MATL. AS PER CBOM 31201056170 REV.00",
+   "department": "Department of Heavy Industry",
+   "ministry": "Ministry of Heavy Industries and Public Enterprises",
+   "quantity": 243,
+   "parent_bid_number": null,
+   "bid_start_date": "2026-12-28T15:50:13+05:30",
+   "bid_end_date": "2027-01-07T16:00:00+05:30",
+   "status": "active",
+   "gem_stage": "Not evaluated",
+   "matched_keywords": [
+    "CBOM"
+   ],
+   "matched_in": [
+    "title",
+    "description"
+   ],
+   "relevance": "review",
+   "match_snippet": "…D HW165.88 FULLY M CD AS PER DRG.31203718800 REV.00 WITH MATL. AS PER CBOM 31203718800…",
+   "first_seen_at": "2026-12-31T19:00:00+05:30",
+   "last_seen_at": "2026-12-31T19:00:00+05:30",
+   "first_seen_run": null
+  },
+  {
+   "bid_number": "GEM/2026/B/8441648",
+   "url": "https://bidplus.gem.gov.in/showbidDocument/10359635",
+   "title": "ASSEMBLY SUPPORT HW 605.06 FULLY M CD AS PER DRG.21203756200 REV.01 WITH MATL. AS PER CBOM…",
+   "description": "ASSEMBLY SUPPORT HW 605.06 FULLY M CD AS PER DRG.21203756200 REV.01 WITH MATL. AS PER CBOM 21203756200 REV.01",
+   "department": "Department of Heavy Industry",
+   "ministry": "Ministry of Heavy Industries and Public Enterprises",
+   "quantity": 100,
+   "parent_bid_number": null,
+   "bid_start_date": "2026-12-26T15:38:23+05:30",
+   "bid_end_date": "2027-01-05T16:00:00+05:30",
+   "status": "active",
+   "gem_stage": "Not evaluated",
+   "matched_keywords": [
+    "CBOM"
+   ],
+   "matched_in": [
+    "title",
+    "description"
+   ],
+   "relevance": "review",
+   "match_snippet": "…HW 605.06 FULLY M CD AS PER DRG.21203756200 REV.01 WITH MATL. AS PER CBOM…",
+   "first_seen_at": "2026-12-31T19:00:00+05:30",
+   "last_seen_at": "2026-12-31T19:00:00+05:30",
+   "first_seen_run": null
+  },
+  {
+   "bid_number": "GEM/2026/B/8439200",
+   "url": "https://bidplus.gem.gov.in/showbidDocument/10356658",
+   "title": "PIPE WRENCH (HW-634.11) -- ITEM AS PER DRG. 21202756090 REV. 00 WITH MATL. AS PER CBOM 21202756090…",
+   "description": "PIPE WRENCH (HW-634.11) -- ITEM AS PER DRG. 21202756090 REV. 00 WITH MATL. AS PER CBOM 21202756090, PIPE WRENCH (HW-634.12) -- ITEM AS PER DRG. 21202756110 REV. 00 WITH MATL. AS PER CBOM 21202756110 RE",
+   "department": "Department of Heavy Industry",
+   "ministry": "Ministry of Heavy Industries and Public Enterprises",
+   "quantity": 2,
+   "parent_bid_number": null,
+   "bid_start_date": "2026-12-25T11:37:22+05:30",
+   "bid_end_date": "2027-01-04T12:00:00+05:30",
+   "status": "active",
+   "gem_stage": "Not evaluated",
+   "matched_keywords": [
+    "CBOM"
+   ],
+   "matched_in": [
+    "title",
+    "description"
+   ],
+   "relevance": "review",
+   "match_snippet": "…(HW-634.11) -- ITEM AS PER DRG. 21202756090 REV. 00 WITH MATL. AS PER CBOM 21202756090…",
+   "first_seen_at": "2026-12-31T19:00:00+05:30",
+   "last_seen_at": "2026-12-31T19:00:00+05:30",
+   "first_seen_run": null
+  },
+  {
+   "bid_number": "GEM/2026/B/8432087",
+   "url": "https://bidplus.gem.gov.in/showbidDocument/10348602",
+   "title": "SD WAN CPE edge device dual SIM, SD WAN Hub device VPN termination, HA, SD WAN Controller…",
+   "description": "SD WAN CPE edge device dual SIM, SD WAN Hub device VPN termination, HA, SD WAN Controller Orchestrator licence, Health monitoring software platform licence, CCTV Health Monitoring Server, Data Diode, Installation, integration and commissioning at Police Stations, DC and DR installation, DC DR replication setup and DR drill, Training and documentation, HBOM SBOM preparation and submission, 24x7 NOC monitoring service for 06 years, WhatsApp alert integration for 06 years, SMS alert integration for 06 years, Annual VAPT by CERT In empanelled auditor for 06 years, SIM connectivity Data charges for 06 years, Comprehensive AMC for the complete solution for 05 years",
+   "department": "Central Police Organisation",
+   "ministry": "Ministry of Home Affairs",
+   "quantity": 466,
+   "parent_bid_number": null,
+   "bid_start_date": "2026-12-23T17:24:37+05:30",
+   "bid_end_date": "2027-02-01T10:00:00+05:30",
+   "status": "active",
+   "gem_stage": "Not evaluated",
+   "matched_keywords": [
+    "SBOM",
+    "HBOM"
+   ],
+   "matched_in": [
+    "description"
+   ],
+   "relevance": "likely",
+   "match_snippet": "…C DR replication setup and DR drill, Training and documentation, HBOM SBOM preparation and submission, 24x7 NOC monitoring service for 06 years,…",
+   "first_seen_at": "2026-12-31T19:00:00+05:30",
+   "last_seen_at": "2026-12-31T19:00:00+05:30",
+   "first_seen_run": null
+  },
+  {
+   "bid_number": "GEM/2026/B/8421819",
+   "url": "https://bidplus.gem.gov.in/showbidDocument/10336872",
+   "title": "WRENCH (HW-263.55) -- FULLY M/CD ITEM AS PER DRG. 21060118530 REV. 02 WITH MATL. AS PER CBOM…",
+   "description": "WRENCH (HW-263.55) -- FULLY M/CD ITEM AS PER DRG. 21060118530 REV. 02 WITH MATL. AS PER CBOM 21060118",
+   "department": "Department of Heavy Industry",
+   "ministry": "Ministry of Heavy Industries and Public Enterprises",
+   "quantity": 1,
+   "parent_bid_number": null,
+   "bid_start_date": "2026-12-21T17:08:17+05:30",
+   "bid_end_date": "2026-12-31T18:00:00+05:30",
+   "status": "closed",
+   "gem_stage": "Not evaluated",
+   "matched_keywords": [
+    "CBOM"
+   ],
+   "matched_in": [
+    "title",
+    "description"
+   ],
+   "relevance": "review",
+   "match_snippet": "…-- FULLY M/CD ITEM AS PER DRG. 21060118530 REV. 02 WITH MATL. AS PER CBOM…",
+   "first_seen_at": "2026-12-31T19:00:00+05:30",
+   "last_seen_at": "2026-12-31T19:00:00+05:30",
+   "first_seen_run": null
+  },
+  {
+   "bid_number": "GEM/2026/B/8399090",
+   "url": "https://bidplus.gem.gov.in/showbidDocument/10310473",
+   "title": "E1A1Z40526_AA1060220253_AS ROUND 90 DIN EN 10269 GRPOINT21CRMOV5_7_AS PER BHEL SPEC AS PER BHEL…",
+   "description": "E1A1Z40526_AA1060220253_AS ROUND 90 DIN EN 10269 GRPOINT21CRMOV5_7_AS PER BHEL SPEC AS PER BHEL SQP AND PQC",
+   "department": "Department of Heavy Industry",
+   "ministry": "Ministry of Heavy Industries and Public Enterprises",
+   "quantity": 73000,
+   "parent_bid_number": null,
+   "bid_start_date": "2026-12-16T10:49:19+05:30",
+   "bid_end_date": "2026-12-30T11:00:00+05:30",
+   "status": "closed",
+   "gem_stage": "Not evaluated",
+   "matched_keywords": [
+    "PQC"
+   ],
+   "matched_in": [
+    "description"
+   ],
+   "relevance": "review",
+   "match_snippet": "…0 DIN EN 10269 GRPOINT21CRMOV5_7_AS PER BHEL SPEC AS PER BHEL SQP AND PQC",
+   "first_seen_at": "2026-12-31T19:00:00+05:30",
+   "last_seen_at": "2026-12-31T19:00:00+05:30",
+   "first_seen_run": null
+  },
+  {
+   "bid_number": "GEM/2026/B/8344998",
+   "url": "https://bidplus.gem.gov.in/showbidDocument/10248198",
+   "title": "D1A1Z40523_ HY1012570100_ ANGLE 100X100X10 SA/IS2062 E350 GRADE-BR AS PER BHEL SPEC AND AS PER…",
+   "description": "D1A1Z40523_ HY1012570100_ ANGLE 100X100X10 SA/IS2062 E350 GRADE-BR AS PER BHEL SPEC AND AS PER PQC AND",
+   "department": "Department of Heavy Industry",
+   "ministry": "Ministry of Heavy Industries and Public Enterprises",
+   "quantity": 14500,
+   "parent_bid_number": null,
+   "bid_start_date": "2026-12-03T11:42:35+05:30",
+   "bid_end_date": "2026-12-21T12:00:00+05:30",
+   "status": "closed",
+   "gem_stage": "Technical evaluation",
+   "matched_keywords": [
+    "PQC"
+   ],
+   "matched_in": [
+    "description"
+   ],
+   "relevance": "review",
+   "match_snippet": "…ANGLE 100X100X10 SA/IS2062 E350 GRADE-BR AS PER BHEL SPEC AND AS PER PQC AND",
+   "first_seen_at": "2026-12-31T19:00:00+05:30",
+   "last_seen_at": "2026-12-31T19:00:00+05:30",
+   "first_seen_run": null
+  },
+  {
+   "bid_number": "GEM/2026/B/8336498",
+   "url": "https://bidplus.gem.gov.in/showbidDocument/10238533",
+   "title": "FULLY FINISHED JOURNAL BEARING DIA 250 MM X 180 MM AS PER CBOM 01160418000 AND DRAWINGS /…",
+   "description": "FULLY FINISHED JOURNAL BEARING DIA 250 MM X 180 MM AS PER CBOM 01160418000 AND DRAWINGS / STANDARDS, FULLY FINISHED COMBINED THRUST AND JOURNAL BEARING DIA 315 MM X 290 MM AS PER CBOM 01170318000",
+   "department": "Department of Heavy Industry",
+   "ministry": "Ministry of Heavy Industries and Public Enterprises",
+   "quantity": 12,
+   "parent_bid_number": null,
+   "bid_start_date": "2026-12-01T13:59:51+05:30",
+   "bid_end_date": "2026-12-28T14:00:00+05:30",
+   "status": "closed",
+   "gem_stage": "Technical evaluation",
+   "matched_keywords": [
+    "CBOM"
+   ],
+   "matched_in": [
+    "title",
+    "description"
+   ],
+   "relevance": "review",
+   "match_snippet": "FULLY FINISHED JOURNAL BEARING DIA 250 MM X 180 MM AS PER CBOM 01160418000 AND DRAWINGS /…",
+   "first_seen_at": "2026-12-31T19:00:00+05:30",
+   "last_seen_at": "2026-12-31T19:00:00+05:30",
+   "first_seen_run": null
+  },
+  {
+   "bid_number": "GEM/2026/B/8331806",
+   "url": "https://bidplus.gem.gov.in/showbidDocument/10233049",
+   "title": "D2A1Z40493_ AA1049457030_ PIPE(EFSW) 355.6X6.35 CS SA672 GRB60 CL22 AS PAER BHEL SPEC AND BHEL…",
+   "description": "D2A1Z40493_ AA1049457030_ PIPE(EFSW) 355.6X6.35 CS SA672 GRB60 CL22 AS PAER BHEL SPEC AND BHEL SQP PQC",
+   "department": "Department of Heavy Industry",
+   "ministry": "Ministry of Heavy Industries and Public Enterprises",
+   "quantity": 84,
+   "parent_bid_number": null,
+   "bid_start_date": "2026-11-30T13:58:46+05:30",
+   "bid_end_date": "2026-12-14T14:00:00+05:30",
+   "status": "closed",
+   "gem_stage": "Financial evaluation",
+   "matched_keywords": [
+    "PQC"
+   ],
+   "matched_in": [
+    "description"
+   ],
+   "relevance": "review",
+   "match_snippet": "…E(EFSW) 355.6X6.35 CS SA672 GRB60 CL22 AS PAER BHEL SPEC AND BHEL SQP PQC",
+   "first_seen_at": "2026-12-31T19:00:00+05:30",
+   "last_seen_at": "2026-12-31T19:00:00+05:30",
+   "first_seen_run": null
+  },
+  {
+   "bid_number": "GEM/2026/B/8327133",
+   "url": "https://bidplus.gem.gov.in/showbidDocument/10227406",
+   "title": "Repair, Maintenance, and Installation of Plant/ Systems/Equipments (Version 2) - Industry Unit…",
+   "description": "Repair, Maintenance, and Installation of Plant/ Systems/Equipments (Version 2) - Industry Unit; Power House Equipment, LIFT; AS PER PQC",
+   "department": "Energy Department Uttar Pradesh",
+   "ministry": "",
+   "quantity": 1,
+   "parent_bid_number": null,
+   "bid_start_date": "2026-11-28T11:55:26+05:30",
+   "bid_end_date": "2026-12-21T12:00:00+05:30",
+   "status": "closed",
+   "gem_stage": "Technical evaluation",
+   "matched_keywords": [
+    "PQC"
+   ],
+   "matched_in": [
+    "description"
+   ],
+   "relevance": "review",
+   "match_snippet": "…ents (Version 2) - Industry Unit; Power House Equipment, LIFT; AS PER PQC",
+   "first_seen_at": "2026-12-31T19:00:00+05:30",
+   "last_seen_at": "2026-12-31T19:00:00+05:30",
+   "first_seen_run": null
+  },
+  {
+   "bid_number": "GEM/2026/B/8325966",
+   "url": "https://bidplus.gem.gov.in/showbidDocument/10225978",
+   "title": "Manpower Outsourcing Services - Fixed Remuneration - Ayurved Medicine Production; Production…",
+   "description": "Manpower Outsourcing Services - Fixed Remuneration - Ayurved Medicine Production; Production Manager; M Pharm Or B Pharm (Ayurved), Manpower Outsourcing Services - Fixed Remuneration - Supply Chain Management; Supply Chain Manager; BBA or MBA or Other equivalent Supply Chain Degree",
+   "department": "Health & Family Welfare Department Gujarat",
+   "ministry": "",
+   "quantity": 8,
+   "parent_bid_number": null,
+   "bid_start_date": "2026-11-28T12:56:18+05:30",
+   "bid_end_date": "2026-12-08T13:00:00+05:30",
+   "status": "closed",
+   "gem_stage": "Technical evaluation",
+   "matched_keywords": [
+    "supply chain"
+   ],
+   "matched_in": [
+    "description"
+   ],
+   "relevance": "likely",
+   "match_snippet": "…Pharm (Ayurved), Manpower Outsourcing Services - Fixed Remuneration - Supply Chain Management; Supply Chain Manager; BBA or MBA or Other equivalent Supp…",
+   "first_seen_at": "2026-12-31T19:00:00+05:30",
+   "last_seen_at": "2026-12-31T19:00:00+05:30",
+   "first_seen_run": null
+  },
+  {
+   "bid_number": "GEM/2026/B/8325035",
+   "url": "https://bidplus.gem.gov.in/showbidDocument/10224897",
+   "title": "Hiring of Third-Party Inspection Agency - RESIDENT INSPECTION IN INDIA MONTHLY BASIS INSPECTION…",
+   "description": "Hiring of Third-Party Inspection Agency - RESIDENT INSPECTION IN INDIA MONTHLY BASIS INSPECTION QTY 4; AS PER SOW; AS PER PQC STATED IN SOW",
+   "department": "Department of Defence Production",
+   "ministry": "Ministry of Defence",
+   "quantity": 2,
+   "parent_bid_number": null,
+   "bid_start_date": "2026-12-02T16:20:43+05:30",
+   "bid_end_date": "2026-12-09T15:00:00+05:30",
+   "status": "closed",
+   "gem_stage": "Technical evaluation",
+   "matched_keywords": [
+    "PQC"
+   ],
+   "matched_in": [
+    "description"
+   ],
+   "relevance": "review",
+   "match_snippet": "…NSPECTION IN INDIA MONTHLY BASIS INSPECTION QTY 4; AS PER SOW; AS PER PQC STATED IN SOW",
+   "first_seen_at": "2026-12-31T19:00:00+05:30",
+   "last_seen_at": "2026-12-31T19:00:00+05:30",
+   "first_seen_run": null
+  },
+  {
+   "bid_number": "GEM/2026/B/8317550",
+   "url": "https://bidplus.gem.gov.in/showbidDocument/10216364",
+   "title": "D2A1Z40079_ 1_ AA1071055550_ AS PER BHEL AA10755 AS PER BHEL SPQ PQC, D2A1Z40079_ 1_ HY1071155733_…",
+   "description": "D2A1Z40079_ 1_ AA1071055550_ AS PER BHEL AA10755 AS PER BHEL SPQ PQC, D2A1Z40079_ 1_ HY1071155733_ PIPE(SMLS) 60.3X5.54 SS SA312 TP321_ AS PER BHEL AA10755 AS PER BHEL SPQ",
+   "department": "Department of Heavy Industry",
+   "ministry": "Ministry of Heavy Industries and Public Enterprises",
+   "quantity": 1500,
+   "parent_bid_number": null,
+   "bid_start_date": "2026-11-26T11:35:29+05:30",
+   "bid_end_date": "2026-12-10T12:00:00+05:30",
+   "status": "closed",
+   "gem_stage": "Technical evaluation",
+   "matched_keywords": [
+    "PQC"
+   ],
+   "matched_in": [
+    "title",
+    "description"
+   ],
+   "relevance": "review",
+   "match_snippet": "D2A1Z40079_ 1_ AA1071055550_ AS PER BHEL AA10755 AS PER BHEL SPQ PQC, D2A1Z40079_ 1_ HY1071155733_…",
+   "first_seen_at": "2026-12-31T19:00:00+05:30",
+   "last_seen_at": "2026-12-31T19:00:00+05:30",
+   "first_seen_run": null
+  },
+  {
+   "bid_number": "GEM/2026/B/8299253",
+   "url": "https://bidplus.gem.gov.in/showbidDocument/10195043",
+   "title": "D2A1Z40160_ 1_ HY1011052849_ TUBE CS 48.8 X 3.25 GALV AS PER BHEL SPEC AA10152 AS PER BHEL PQC…",
+   "description": "D2A1Z40160_ 1_ HY1011052849_ TUBE CS 48.8 X 3.25 GALV AS PER BHEL SPEC AA10152 AS PER BHEL PQC AND SQP",
+   "department": "Department of Heavy Industry",
+   "ministry": "Ministry of Heavy Industries and Public Enterprises",
+   "quantity": 900,
+   "parent_bid_number": null,
+   "bid_start_date": "2026-11-20T15:50:41+05:30",
+   "bid_end_date": "2026-12-07T16:00:00+05:30",
+   "status": "closed",
+   "gem_stage": "Financial evaluation",
+   "matched_keywords": [
+    "PQC"
+   ],
+   "matched_in": [
+    "title",
+    "description"
+   ],
+   "relevance": "review",
+   "match_snippet": "…052849_ TUBE CS 48.8 X 3.25 GALV AS PER BHEL SPEC AA10152 AS PER BHEL PQC…",
+   "first_seen_at": "2026-12-31T19:00:00+05:30",
+   "last_seen_at": "2026-12-31T19:00:00+05:30",
+   "first_seen_run": null
+  },
+  {
+   "bid_number": "GEM/2026/B/8257889",
+   "url": "https://bidplus.gem.gov.in/showbidDocument/10147249",
+   "title": "D2A1Z40530_ AA1049355067_ PIPE(SMLS) - 17.1X 3.2 CS SA106 GR B AS BHEL SPEC AS PER BHEL PQC AND SQP",
+   "description": "D2A1Z40530_ AA1049355067_ PIPE(SMLS) - 17.1X 3.2 CS SA106 GR B AS BHEL SPEC AS PER BHEL PQC AND SQP",
+   "department": "Department of Heavy Industry",
+   "ministry": "Ministry of Heavy Industries and Public Enterprises",
+   "quantity": 600,
+   "parent_bid_number": null,
+   "bid_start_date": "2026-11-12T09:50:25+05:30",
+   "bid_end_date": "2026-11-23T10:00:00+05:30",
+   "status": "closed",
+   "gem_stage": "Financial evaluation",
+   "matched_keywords": [
+    "PQC"
+   ],
+   "matched_in": [
+    "title",
+    "description"
+   ],
+   "relevance": "review",
+   "match_snippet": "…355067_ PIPE(SMLS) - 17.1X 3.2 CS SA106 GR B AS BHEL SPEC AS PER BHEL PQC AND SQP",
+   "first_seen_at": "2026-12-31T19:00:00+05:30",
+   "last_seen_at": "2026-12-31T19:00:00+05:30",
+   "first_seen_run": null
+  },
+  {
+   "bid_number": "GEM/2026/B/8253310",
+   "url": "https://bidplus.gem.gov.in/showbidDocument/10141770",
+   "title": "Repair, Maintenance, and Installation of Plant/ Systems/Equipments (Version 2) - CHP; ROUND THE…",
+   "description": "Repair, Maintenance, and Installation of Plant/ Systems/Equipments (Version 2) - CHP; ROUND THE CLOCK UNLOADING WORK OF COAL THROUGH WAGON TIPPLER/TRACK HOPPER OF COAL HANDLING PLANT, 2X500 MW, DTPS, ANPARA; as per PQC",
+   "department": "Energy Department Uttar Pradesh",
+   "ministry": "",
+   "quantity": 4,
+   "parent_bid_number": null,
+   "bid_start_date": "2026-11-07T13:37:58+05:30",
+   "bid_end_date": "2026-12-07T14:00:00+05:30",
+   "status": "closed",
+   "gem_stage": "Technical evaluation",
+   "matched_keywords": [
+    "PQC"
+   ],
+   "matched_in": [
+    "description"
+   ],
+   "relevance": "review",
+   "match_snippet": "…R/TRACK HOPPER OF COAL HANDLING PLANT, 2X500 MW, DTPS, ANPARA; as per PQC",
+   "first_seen_at": "2026-12-31T19:00:00+05:30",
+   "last_seen_at": "2026-12-31T19:00:00+05:30",
+   "first_seen_run": null
+  },
+  {
+   "bid_number": "GEM/2026/B/8248711",
+   "url": "https://bidplus.gem.gov.in/showbidDocument/10136489",
+   "title": "CONNECTION PIECE (HW-399.309) -- ITEM AS PER DRG. 01183258210 REV. 00 WITH MATL. AS PER CBOM…",
+   "description": "CONNECTION PIECE (HW-399.309) -- ITEM AS PER DRG. 01183258210 REV. 00 WITH MATL. AS PER CBOM 01183258",
+   "department": "Department of Heavy Industry",
+   "ministry": "Ministry of Heavy Industries and Public Enterprises",
+   "quantity": 20,
+   "parent_bid_number": null,
+   "bid_start_date": "2026-11-06T13:24:06+05:30",
+   "bid_end_date": "2026-11-16T14:00:00+05:30",
+   "status": "closed",
+   "gem_stage": "Financial evaluation",
+   "matched_keywords": [
+    "CBOM"
+   ],
+   "matched_in": [
+    "title",
+    "description"
+   ],
+   "relevance": "review",
+   "match_snippet": "…HW-399.309) -- ITEM AS PER DRG. 01183258210 REV. 00 WITH MATL. AS PER CBOM…",
+   "first_seen_at": "2026-12-31T19:00:00+05:30",
+   "last_seen_at": "2026-12-31T19:00:00+05:30",
+   "first_seen_run": null
+  },
+  {
+   "bid_number": "GEM/2026/B/8228455",
+   "url": "https://bidplus.gem.gov.in/showbidDocument/10113500",
+   "title": "SBoM Analysis Tool-3 year license",
+   "description": "SBoM Analysis Tool-3 year license",
+   "department": "Standardisation Testing and Quality Certification",
+   "ministry": "Ministry of Electronics and Information Technology",
+   "quantity": 3,
+   "parent_bid_number": null,
+   "bid_start_date": "2026-11-30T13:01:53+05:30",
+   "bid_end_date": "2027-01-07T17:00:00+05:30",
+   "status": "active",
+   "gem_stage": "Not evaluated",
+   "matched_keywords": [
+    "SBOM"
+   ],
+   "matched_in": [
+    "title",
+    "description"
+   ],
+   "relevance": "likely",
+   "match_snippet": "SBoM Analysis Tool-3 year license",
+   "first_seen_at": "2026-12-31T19:00:00+05:30",
+   "last_seen_at": "2026-12-31T19:00:00+05:30",
+   "first_seen_run": null
+  },
+  {
+   "bid_number": "GEM/2026/B/8218670",
+   "url": "https://bidplus.gem.gov.in/showbidDocument/10102042",
+   "title": "1. - W90310764068-NTPC SINGRAULI-SHAFT SEAL COMPENSATOR IN FINISH MACHINED CONDITION AS PER CBOM 01",
+   "description": "1. - W90310764068-NTPC SINGRAULI-SHAFT SEAL COMPENSATOR IN FINISH MACHINED CONDITION AS PER CBOM 01",
+   "department": "Department of Heavy Industry",
+   "ministry": "Ministry of Heavy Industries and Public Enterprises",
+   "quantity": 16,
+   "parent_bid_number": null,
+   "bid_start_date": "2026-10-30T10:40:47+05:30",
+   "bid_end_date": "2026-11-27T11:00:00+05:30",
+   "status": "closed",
+   "gem_stage": "Technical evaluation",
+   "matched_keywords": [
+    "CBOM"
+   ],
+   "matched_in": [
+    "title",
+    "description"
+   ],
+   "relevance": "review",
+   "match_snippet": "…SINGRAULI-SHAFT SEAL COMPENSATOR IN FINISH MACHINED CONDITION AS PER CBOM 01",
+   "first_seen_at": "2026-12-31T19:00:00+05:30",
+   "last_seen_at": "2026-12-31T19:00:00+05:30",
+   "first_seen_run": null
+  },
+  {
+   "bid_number": "GEM/2026/B/8161168",
+   "url": "https://bidplus.gem.gov.in/showbidDocument/10035455",
+   "title": "SEALING WASHER A 14x18 HW210.021 AS PER STD. ST24002 REV.03 SIZE NO. 021 WITH MATERIAL AA12028…",
+   "description": "SEALING WASHER A 14x18 HW210.021 AS PER STD. ST24002 REV.03 SIZE NO. 021 WITH MATERIAL AA12028 REV.06, SEALING RING HW100.96 AS PER DRG. 41202602042 REV.01 WITH MATL. AS PER CBOM 41202602042 REV.02",
+   "department": "Department of Heavy Industry",
+   "ministry": "Ministry of Heavy Industries and Public Enterprises",
+   "quantity": 14,
+   "parent_bid_number": null,
+   "bid_start_date": "2026-10-14T16:06:00+05:30",
+   "bid_end_date": "2026-10-24T17:00:00+05:30",
+   "status": "closed",
+   "gem_stage": "Bid award",
+   "matched_keywords": [
+    "CBOM"
+   ],
+   "matched_in": [
+    "description"
+   ],
+   "relevance": "review",
+   "match_snippet": "…EALING RING HW100.96 AS PER DRG. 41202602042 REV.01 WITH MATL. AS PER CBOM 41202602042 REV.02",
+   "first_seen_at": "2026-12-31T19:00:00+05:30",
+   "last_seen_at": "2026-12-31T19:00:00+05:30",
+   "first_seen_run": null
+  },
+  {
+   "bid_number": "GEM/2026/B/8144201",
+   "url": "https://bidplus.gem.gov.in/showbidDocument/10016094",
+   "title": "W90311703089 DRG: 01170356000 REV: 02 FINISH MACHINED COMBINED JOURNAL AND THRUST BEARING OF SIZE…",
+   "description": "W90311703089 DRG: 01170356000 REV: 02 FINISH MACHINED COMBINED JOURNAL AND THRUST BEARING OF SIZE D3, W90311818048 DRG: 01181856000 REV: 01 FINISH MACHINED JOURNAL BEARING D475X425 AS PER CBOM 011818560",
+   "department": "Department of Heavy Industry",
+   "ministry": "Ministry of Heavy Industries and Public Enterprises",
+   "quantity": 5,
+   "parent_bid_number": null,
+   "bid_start_date": "2026-10-10T16:46:18+05:30",
+   "bid_end_date": "2026-12-02T14:00:00+05:30",
+   "status": "closed",
+   "gem_stage": "Technical evaluation",
+   "matched_keywords": [
+    "CBOM"
+   ],
+   "matched_in": [
+    "description"
+   ],
+   "relevance": "review",
+   "match_snippet": "…: 01181856000 REV: 01 FINISH MACHINED JOURNAL BEARING D475X425 AS PER CBOM 011818560",
+   "first_seen_at": "2026-12-31T19:00:00+05:30",
+   "last_seen_at": "2026-12-31T19:00:00+05:30",
+   "first_seen_run": null
+  },
+  {
+   "bid_number": "GEM/2026/B/8136924",
+   "url": "https://bidplus.gem.gov.in/showbidDocument/10007780",
+   "title": "Custom Bid for Services - Global Supply Chain Management Program",
+   "description": "Custom Bid for Services - Global Supply Chain Management Program",
+   "department": "Department of Military Affairs",
+   "ministry": "Ministry of Defence",
+   "quantity": 1,
+   "parent_bid_number": null,
+   "bid_start_date": "2026-10-09T14:41:06+05:30",
+   "bid_end_date": "2026-10-29T10:00:00+05:30",
+   "status": "closed",
+   "gem_stage": "Financial evaluation",
+   "matched_keywords": [
+    "supply chain"
+   ],
+   "matched_in": [
+    "title",
+    "description"
+   ],
+   "relevance": "likely",
+   "match_snippet": "Custom Bid for Services - Global Supply Chain Management Program",
+   "first_seen_at": "2026-12-31T19:00:00+05:30",
+   "last_seen_at": "2026-12-31T19:00:00+05:30",
+   "first_seen_run": null
+  },
+  {
+   "bid_number": "GEM/2026/B/8127908",
+   "url": "https://bidplus.gem.gov.in/showbidDocument/9997618",
+   "title": "Hiring of Consultants - Milestone/Deliverable Based - Technology Consultants, Management…",
+   "description": "Hiring of Consultants - Milestone/Deliverable Based - Technology Consultants, Management Consultants, Functional Consultants; Project Manager Solution Architect Supply Chain / On-ground Lead Business Analyst / Traceability Lead Development / Mobile L..",
+   "department": "NORTH EASTERN REGIONAL AGRICULTURAL MARKETING Corporation Limited",
+   "ministry": "Ministry of Development of North Eastern Region",
+   "quantity": 1,
+   "parent_bid_number": null,
+   "bid_start_date": "2026-10-07T15:12:52+05:30",
+   "bid_end_date": "2026-11-11T16:00:00+05:30",
+   "status": "closed",
+   "gem_stage": "Bid award",
+   "matched_keywords": [
+    "supply chain"
+   ],
+   "matched_in": [
+    "description"
+   ],
+   "relevance": "likely",
+   "match_snippet": "…nsultants, Functional Consultants; Project Manager Solution Architect Supply Chain / On-ground Lead Business Analyst / Traceability Lead Development / M…",
+   "first_seen_at": "2026-12-31T19:00:00+05:30",
+   "last_seen_at": "2026-12-31T19:00:00+05:30",
+   "first_seen_run": null
+  },
+  {
+   "bid_number": "GEM/2026/B/8113221",
+   "url": "https://bidplus.gem.gov.in/showbidDocument/9980735",
+   "title": "VALVE CONE (HW-065.02. 11) -- FULLY M/CD ITEM AS PER DRG. 31202624030 REV. 02 WITH MATL. AS PER…",
+   "description": "VALVE CONE (HW-065.02. 11) -- FULLY M/CD ITEM AS PER DRG. 31202624030 REV. 02 WITH MATL. AS PER CBOM 3, FLANGE (HW-388.03) -- FULLY M/CD ITEM AS PER DRG. 21202457010 REV. 00 WITH MATL. AS PER CBOM 212024",
+   "department": "Department of Heavy Industry",
+   "ministry": "Ministry of Heavy Industries and Public Enterprises",
+   "quantity": 10,
+   "parent_bid_number": null,
+   "bid_start_date": "2026-10-03T14:33:17+05:30",
+   "bid_end_date": "2026-10-15T15:00:00+05:30",
+   "status": "closed",
+   "gem_stage": "Bid award",
+   "matched_keywords": [
+    "CBOM"
+   ],
+   "matched_in": [
+    "description"
+   ],
+   "relevance": "review",
+   "match_snippet": "…-- FULLY M/CD ITEM AS PER DRG. 31202624030 REV. 02 WITH MATL. AS PER CBOM 3, FLANGE (HW-388.03) -- FULLY M/CD ITEM AS PER DRG. 21202457010 REV.…",
+   "first_seen_at": "2026-12-31T19:00:00+05:30",
+   "last_seen_at": "2026-12-31T19:00:00+05:30",
+   "first_seen_run": null
+  },
+  {
+   "bid_number": "GEM/2026/B/8107699",
+   "url": "https://bidplus.gem.gov.in/showbidDocument/9974285",
+   "title": "OIL STRAINER (HW-351.97) -- FULLY M/CD ITEM AS PER DRG. 11192350005 REV. 08 WITH MATL. AS PER…",
+   "description": "OIL STRAINER (HW-351.97) -- FULLY M/CD ITEM AS PER DRG. 11192350005 REV. 08 WITH MATL. AS PER CBOM 11",
+   "department": "Department of Heavy Industry",
+   "ministry": "Ministry of Heavy Industries and Public Enterprises",
+   "quantity": 2,
+   "parent_bid_number": null,
+   "bid_start_date": "2026-10-01T14:30:07+05:30",
+   "bid_end_date": "2026-10-12T15:00:00+05:30",
+   "status": "closed",
+   "gem_stage": "Bid award",
+   "matched_keywords": [
+    "CBOM"
+   ],
+   "matched_in": [
+    "description"
+   ],
+   "relevance": "review",
+   "match_snippet": "…-- FULLY M/CD ITEM AS PER DRG. 11192350005 REV. 08 WITH MATL. AS PER CBOM 11",
+   "first_seen_at": "2026-12-31T19:00:00+05:30",
+   "last_seen_at": "2026-12-31T19:00:00+05:30",
+   "first_seen_run": null
+  },
+  {
+   "bid_number": "GEM/2026/B/8106469",
+   "url": "https://bidplus.gem.gov.in/showbidDocument/9972877",
+   "title": "SUPPORT VAR.01 HW 291.48 FULLY M CD ITEM AS PER DRG. 21204218040 REV.00 WITH MATL. AS PER CBOM…",
+   "description": "SUPPORT VAR.01 HW 291.48 FULLY M CD ITEM AS PER DRG. 21204218040 REV.00 WITH MATL. AS PER CBOM 21204218040 REV.00, SUPPORT VAR.00 HW 291.56 FULLY M CD ITEM AS PER DRG. 21204246010 REV.00 WITH MATL. AS PER CBOM 21204246010 VAR.00 REV.01",
+   "department": "Department of Heavy Industry",
+   "ministry": "Ministry of Heavy Industries and Public Enterprises",
+   "quantity": 26,
+   "parent_bid_number": null,
+   "bid_start_date": "2026-10-01T13:41:54+05:30",
+   "bid_end_date": "2026-10-16T12:00:00+05:30",
+   "status": "closed",
+   "gem_stage": "Bid award",
+   "matched_keywords": [
+    "CBOM"
+   ],
+   "matched_in": [
+    "title",
+    "description"
+   ],
+   "relevance": "review",
+   "match_snippet": "…1.48 FULLY M CD ITEM AS PER DRG. 21204218040 REV.00 WITH MATL. AS PER CBOM…",
+   "first_seen_at": "2026-12-31T19:00:00+05:30",
+   "last_seen_at": "2026-12-31T19:00:00+05:30",
+   "first_seen_run": null
+  },
+  {
+   "bid_number": "GEM/2026/B/8103664",
+   "url": "https://bidplus.gem.gov.in/showbidDocument/9969639",
+   "title": "FLANGE (HW-065.03. 01) -- FULLY M/CD ITEM AS PER DRG. 21202301010 REV. 01 WITH MATL. AS PER CBOM.…",
+   "description": "FLANGE (HW-065.03. 01) -- FULLY M/CD ITEM AS PER DRG. 21202301010 REV. 01 WITH MATL. AS PER CBOM. 21, FLANGE ASSLY. (HW-065.01. 10) -- FULLY M/CD ITEM AS PER DRG. 21202524020 REV. 03 WITH MATL. AS PER CBO",
+   "department": "Department of Heavy Industry",
+   "ministry": "Ministry of Heavy Industries and Public Enterprises",
+   "quantity": 6,
+   "parent_bid_number": null,
+   "bid_start_date": "2026-09-30T16:30:26+05:30",
+   "bid_end_date": "2026-10-10T17:00:00+05:30",
+   "status": "closed",
+   "gem_stage": "Bid award",
+   "matched_keywords": [
+    "CBOM"
+   ],
+   "matched_in": [
+    "title",
+    "description"
+   ],
+   "relevance": "review",
+   "match_snippet": "…-- FULLY M/CD ITEM AS PER DRG. 21202301010 REV. 01 WITH MATL. AS PER CBOM.…",
+   "first_seen_at": "2026-12-31T19:00:00+05:30",
+   "last_seen_at": "2026-12-31T19:00:00+05:30",
+   "first_seen_run": null
+  },
+  {
+   "bid_number": "GEM/2026/B/8098644",
+   "url": "https://bidplus.gem.gov.in/showbidDocument/9964026",
+   "title": "Operation And Maintenance Of Other Machines And Plants - COMPREHENSIVE BATTERY OPERATION AND…",
+   "description": "Operation And Maintenance Of Other Machines And Plants - COMPREHENSIVE BATTERY OPERATION AND MAINTENANCE (CBOM) OF BATTERY-2",
+   "department": "Steel Authority of India Limited",
+   "ministry": "Ministry of Steel",
+   "quantity": 1,
+   "parent_bid_number": null,
+   "bid_start_date": "2026-10-03T12:26:16+05:30",
+   "bid_end_date": "2026-10-19T10:00:00+05:30",
+   "status": "closed",
+   "gem_stage": "Bid award",
+   "matched_keywords": [
+    "CBOM"
+   ],
+   "matched_in": [
+    "description"
+   ],
+   "relevance": "review",
+   "match_snippet": "…achines And Plants - COMPREHENSIVE BATTERY OPERATION AND MAINTENANCE (CBOM) OF BATTERY-2",
+   "first_seen_at": "2026-12-31T19:00:00+05:30",
+   "last_seen_at": "2026-12-31T19:00:00+05:30",
+   "first_seen_run": null
+  },
+  {
+   "bid_number": "GEM/2026/B/8091939",
+   "url": "https://bidplus.gem.gov.in/showbidDocument/9956488",
+   "title": "SEALING WASHER A 14x18 HW210.021 AS PER STD. ST24002 REV.03 SIZE NO. 021 WITH MATERIAL AA12028…",
+   "description": "SEALING WASHER A 14x18 HW210.021 AS PER STD. ST24002 REV.03 SIZE NO. 021 WITH MATERIAL AA12028 REV.06, SEALING RING HW100.96 AS PER DRG. 41202602042 REV.01 WITH MATL. AS PER CBOM 41202602042 REV.02",
+   "department": "Department of Heavy Industry",
+   "ministry": "Ministry of Heavy Industries and Public Enterprises",
+   "quantity": 14,
+   "parent_bid_number": null,
+   "bid_start_date": "2026-09-28T14:37:17+05:30",
+   "bid_end_date": "2026-10-12T15:00:00+05:30",
+   "status": "closed",
+   "gem_stage": "Financial evaluation",
+   "matched_keywords": [
+    "CBOM"
+   ],
+   "matched_in": [
+    "description"
+   ],
+   "relevance": "review",
+   "match_snippet": "…EALING RING HW100.96 AS PER DRG. 41202602042 REV.01 WITH MATL. AS PER CBOM 41202602042 REV.02",
+   "first_seen_at": "2026-12-31T19:00:00+05:30",
+   "last_seen_at": "2026-12-31T19:00:00+05:30",
+   "first_seen_run": null
+  }
+ ]
+}

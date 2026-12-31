@@ -1,0 +1,433 @@
+{
+ "status": 1,
+ "code": 200,
+ "message": "Success",
+ "response": {
+  "response": {
+   "numFound": 14,
+   "start": 0,
+   "docs": [
+    {
+     "id": "9956488",
+     "b_id": [
+      9956488
+     ],
+     "b_bid_number": [
+      "GEM/2026/B/8091939"
+     ],
+     "b_category_name": [
+      "SEALING WASHER A 14x18 HW210.021 AS PER STD. ST24002 REV.03 SIZE NO. 021 WITH MATERIAL AA12028 REV."
+     ],
+     "bd_category_name": [
+      "SEALING WASHER A 14x18 HW210.021 AS PER STD. ST24002 REV.03 SIZE NO. 021 WITH MATERIAL AA12028 REV.06, SEALING RING HW100.96 AS PER DRG. 41202602042 REV.01 WITH MATL. AS PER CBOM 41202602042 REV.02"
+     ],
+     "ba_official_details_deptName": [
+      "Department of Heavy Industry"
+     ],
+     "final_start_date_sort": [
+      "2026-09-28T14:37:17Z"
+     ],
+     "final_end_date_sort": [
+      "2026-10-12T15:00:00Z"
+     ],
+     "b_total_quantity": [
+      14
+     ],
+     "b_bid_type": [
+      1
+     ],
+     "b_eval_type": [
+      0
+     ],
+     "b_status": [
+      1
+     ],
+     "b_buyer_status": [
+      2
+     ],
+     "ba_official_details_minName": [
+      "Ministry of Heavy Industries and Public Enterprises"
+     ]
+    },
+    {
+     "id": "9964026",
+     "b_id": [
+      9964026
+     ],
+     "b_bid_number": [
+      "GEM/2026/B/8098644"
+     ],
+     "b_category_name": [
+      "Operation And Maintenance Of Other Machines And Plants - COMPREHENSIVE BATTERY OPERATION AND MAINTE"
+     ],
+     "bd_category_name": [
+      "Operation And Maintenance Of Other Machines And Plants - COMPREHENSIVE BATTERY OPERATION AND MAINTENANCE (CBOM) OF  BATTERY-2"
+     ],
+     "ba_official_details_deptName": [
+      "Steel Authority of India Limited"
+     ],
+     "final_start_date_sort": [
+      "2026-10-03T12:26:16Z"
+     ],
+     "final_end_date_sort": [
+      "2026-10-19T10:00:00Z"
+     ],
+     "b_total_quantity": [
+      1
+     ],
+     "b_bid_type": [
+      1
+     ],
+     "b_eval_type": [
+      0
+     ],
+     "b_status": [
+      2
+     ],
+     "b_buyer_status": [
+      3
+     ],
+     "ba_official_details_minName": [
+      "Ministry of Steel"
+     ]
+    },
+    {
+     "id": "9969639",
+     "b_id": [
+      9969639
+     ],
+     "b_bid_number": [
+      "GEM/2026/B/8103664"
+     ],
+     "b_category_name": [
+      "FLANGE (HW-065.03. 01) -- FULLY M/CD ITEM AS PER DRG. 21202301010 REV. 01 WITH MATL. AS PER CBOM. 2"
+     ],
+     "bd_category_name": [
+      "FLANGE (HW-065.03. 01) -- FULLY M/CD ITEM AS PER DRG. 21202301010 REV. 01 WITH MATL. AS PER CBOM. 21, FLANGE ASSLY. (HW-065.01. 10) -- FULLY M/CD ITEM AS PER DRG. 21202524020 REV. 03 WITH MATL. AS PER CBO"
+     ],
+     "ba_official_details_deptName": [
+      "Department of Heavy Industry"
+     ],
+     "final_start_date_sort": [
+      "2026-09-30T16:30:26Z"
+     ],
+     "final_end_date_sort": [
+      "2026-10-10T17:00:00Z"
+     ],
+     "b_total_quantity": [
+      6
+     ],
+     "b_bid_type": [
+      1
+     ],
+     "b_eval_type": [
+      0
+     ],
+     "b_status": [
+      2
+     ],
+     "b_buyer_status": [
+      3
+     ],
+     "ba_official_details_minName": [
+      "Ministry of Heavy Industries and Public Enterprises"
+     ]
+    },
+    {
+     "id": "9972877",
+     "b_id": [
+      9972877
+     ],
+     "b_bid_number": [
+      "GEM/2026/B/8106469"
+     ],
+     "b_category_name": [
+      "SUPPORT VAR.01 HW 291.48 FULLY M CD ITEM AS PER DRG. 21204218040 REV.00 WITH MATL. AS PER CBOM 2120"
+     ],
+     "bd_category_name": [
+      "SUPPORT VAR.01 HW 291.48 FULLY M CD ITEM AS PER DRG. 21204218040 REV.00 WITH MATL. AS PER CBOM 21204218040 REV.00, SUPPORT VAR.00 HW 291.56 FULLY M CD ITEM AS PER DRG. 21204246010 REV.00 WITH MATL. AS PER CBOM 21204246010 VAR.00 REV.01"
+     ],
+     "ba_official_details_deptName": [
+      "Department of Heavy Industry"
+     ],
+     "final_start_date_sort": [
+      "2026-10-01T13:41:54Z"
+     ],
+     "final_end_date_sort": [
+      "2026-10-16T12:00:00Z"
+     ],
+     "b_total_quantity": [
+      26
+     ],
+     "b_bid_type": [
+      1
+     ],
+     "b_eval_type": [
+      0
+     ],
+     "b_status": [
+      2
+     ],
+     "b_buyer_status": [
+      3
+     ],
+     "ba_official_details_minName": [
+      "Ministry of Heavy Industries and Public Enterprises"
+     ]
+    },
+    {
+     "id": "9974285",
+     "b_id": [
+      9974285
+     ],
+     "b_bid_number": [
+      "GEM/2026/B/8107699"
+     ],
+     "b_category_name": [
+      "OIL STRAINER (HW-351.97) -- FULLY M/CD ITEM AS PER DRG. 11192350005 REV. 08 WITH MATL. AS PER CBOM"
+     ],
+     "bd_category_name": [
+      "OIL STRAINER (HW-351.97) -- FULLY M/CD ITEM AS PER DRG. 11192350005 REV. 08 WITH MATL. AS PER CBOM 11"
+     ],
+     "ba_official_details_deptName": [
+      "Department of Heavy Industry"
+     ],
+     "final_start_date_sort": [
+      "2026-10-01T14:30:07Z"
+     ],
+     "final_end_date_sort": [
+      "2026-10-12T15:00:00Z"
+     ],
+     "b_total_quantity": [
+      2
+     ],
+     "b_bid_type": [
+      1
+     ],
+     "b_eval_type": [
+      0
+     ],
+     "b_status": [
+      2
+     ],
+     "b_buyer_status": [
+      3
+     ],
+     "ba_official_details_minName": [
+      "Ministry of Heavy Industries and Public Enterprises"
+     ]
+    },
+    {
+     "id": "9980735",
+     "b_id": [
+      9980735
+     ],
+     "b_bid_number": [
+      "GEM/2026/B/8113221"
+     ],
+     "b_category_name": [
+      "VALVE CONE (HW-065.02. 11) -- FULLY M/CD ITEM AS PER DRG. 31202624030 REV. 02 WITH MATL. AS PER CBO"
+     ],
+     "bd_category_name": [
+      "VALVE CONE (HW-065.02. 11) -- FULLY M/CD ITEM AS PER DRG. 31202624030 REV. 02 WITH MATL. AS PER CBOM 3, FLANGE (HW-388.03) -- FULLY M/CD ITEM AS PER DRG. 21202457010 REV. 00 WITH MATL. AS PER CBOM 212024"
+     ],
+     "ba_official_details_deptName": [
+      "Department of Heavy Industry"
+     ],
+     "final_start_date_sort": [
+      "2026-10-03T14:33:17Z"
+     ],
+     "final_end_date_sort": [
+      "2026-10-15T15:00:00Z"
+     ],
+     "b_total_quantity": [
+      10
+     ],
+     "b_bid_type": [
+      1
+     ],
+     "b_eval_type": [
+      0
+     ],
+     "b_status": [
+      2
+     ],
+     "b_buyer_status": [
+      3
+     ],
+     "ba_official_details_minName": [
+      "Ministry of Heavy Industries and Public Enterprises"
+     ]
+    },
+    {
+     "id": "10016094",
+     "b_id": [
+      10016094
+     ],
+     "b_bid_number": [
+      "GEM/2026/B/8144201"
+     ],
+     "b_category_name": [
+      "W90311703089 DRG: 01170356000 REV: 02 FINISH MACHINED COMBINED JOURNAL AND THRUST BEARING OF SIZE D"
+     ],
+     "bd_category_name": [
+      "W90311703089 DRG: 01170356000 REV: 02 FINISH MACHINED COMBINED JOURNAL AND THRUST BEARING OF SIZE D3, W90311818048 DRG: 01181856000 REV: 01 FINISH MACHINED JOURNAL BEARING D475X425 AS PER CBOM 011818560"
+     ],
+     "ba_official_details_deptName": [
+      "Department of Heavy Industry"
+     ],
+     "final_start_date_sort": [
+      "2026-10-10T16:46:18Z"
+     ],
+     "final_end_date_sort": [
+      "2026-12-02T14:00:00Z"
+     ],
+     "b_total_quantity": [
+      5
+     ],
+     "b_bid_type": [
+      1
+     ],
+     "b_eval_type": [
+      1
+     ],
+     "b_status": [
+      1
+     ],
+     "b_buyer_status": [
+      1
+     ],
+     "ba_official_details_minName": [
+      "Ministry of Heavy Industries and Public Enterprises"
+     ]
+    },
+    {
+     "id": "10035455",
+     "b_id": [
+      10035455
+     ],
+     "b_bid_number": [
+      "GEM/2026/B/8161168"
+     ],
+     "b_category_name": [
+      "SEALING WASHER A 14x18 HW210.021 AS PER STD. ST24002 REV.03 SIZE NO. 021 WITH MATERIAL AA12028 REV."
+     ],
+     "bd_category_name": [
+      "SEALING WASHER A 14x18 HW210.021 AS PER STD. ST24002 REV.03 SIZE NO. 021 WITH MATERIAL AA12028 REV.06, SEALING RING HW100.96 AS PER DRG. 41202602042 REV.01 WITH MATL. AS PER CBOM 41202602042 REV.02"
+     ],
+     "ba_official_details_deptName": [
+      "Department of Heavy Industry"
+     ],
+     "final_start_date_sort": [
+      "2026-10-14T16:06:00Z"
+     ],
+     "final_end_date_sort": [
+      "2026-10-24T17:00:00Z"
+     ],
+     "b_total_quantity": [
+      14
+     ],
+     "b_bid_type": [
+      1
+     ],
+     "b_eval_type": [
+      0
+     ],
+     "b_status": [
+      2
+     ],
+     "b_buyer_status": [
+      3
+     ],
+     "ba_official_details_minName": [
+      "Ministry of Heavy Industries and Public Enterprises"
+     ]
+    },
+    {
+     "id": "10102042",
+     "b_id": [
+      10102042
+     ],
+     "b_bid_number": [
+      "GEM/2026/B/8218670"
+     ],
+     "b_category_name": [
+      "1. - W90310764068-NTPC SINGRAULI-SHAFT SEAL COMPENSATOR IN FINISH MACHINED CONDITION AS PER CBOM 01"
+     ],
+     "bd_category_name": [
+      "1. - W90310764068-NTPC SINGRAULI-SHAFT SEAL COMPENSATOR IN FINISH MACHINED CONDITION AS PER CBOM 01"
+     ],
+     "ba_official_details_deptName": [
+      "Department of Heavy Industry"
+     ],
+     "final_start_date_sort": [
+      "2026-10-30T10:40:47Z"
+     ],
+     "final_end_date_sort": [
+      "2026-11-27T11:00:00Z"
+     ],
+     "b_total_quantity": [
+      16
+     ],
+     "b_bid_type": [
+      1
+     ],
+     "b_eval_type": [
+      0
+     ],
+     "b_status": [
+      1
+     ],
+     "b_buyer_status": [
+      1
+     ],
+     "ba_official_details_minName": [
+      "Ministry of Heavy Industries and Public Enterprises"
+     ]
+    },
+    {
+     "id": "10136489",
+     "b_id": [
+      10136489
+     ],
+     "b_bid_number": [
+      "GEM/2026/B/8248711"
+     ],
+     "b_category_name": [
+      "CONNECTION PIECE (HW-399.309) -- ITEM AS PER DRG. 01183258210 REV. 00 WITH MATL. AS PER CBOM 011832"
+     ],
+     "bd_category_name": [
+      "CONNECTION PIECE (HW-399.309) -- ITEM AS PER DRG. 01183258210 REV. 00 WITH MATL. AS PER CBOM 01183258"
+     ],
+     "ba_official_details_deptName": [
+      "Department of Heavy Industry"
+     ],
+     "final_start_date_sort": [
+      "2026-11-06T13:24:06Z"
+     ],
+     "final_end_date_sort": [
+      "2026-11-16T14:00:00Z"
+     ],
+     "b_total_quantity": [
+      20
+     ],
+     "b_bid_type": [
+      1
+     ],
+     "b_eval_type": [
+      0
+     ],
+     "b_status": [
+      1
+     ],
+     "b_buyer_status": [
+      2
+     ],
+     "ba_official_details_minName": [
+      "Ministry of Heavy Industries and Public Enterprises"
+     ]
+    }
+   ]
+  }
+ }
+}

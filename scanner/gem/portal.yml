@@ -1,0 +1,92 @@
+# Everything that depends on how GeM's site is built. When GeM changes, fix it here.
+# How to check each value: docs/SELECTORS.md
+# Last checked against the live site: 31 December 2026
+
+listing_path: /all-bids
+data_path: /all-bids-data        # the JSON call the listing page makes
+page_size: 10
+
+# The page keeps its search state in window.param and window.filter, then calls loadBids(page).
+page_function: loadBids
+status_open: ongoing_bids
+status_closed: bidrastatus       # "Bid/RA Status": closed, evaluated and awarded bids
+sort_newest: Bid-Start-Date-Latest
+sort_closed: Bid-End-Date-Latest
+
+# Where records sit in the JSON reply
+json:
+  docs: response.response.docs
+  total: response.response.numFound
+  no_results_code: 404           # GeM replies 404 "No data found" for an empty search. Not an error.
+
+# Record fields, first one present wins. GeM wraps most values in a one-item list.
+fields:
+  gem_id: [b_id, id]
+  bid_number: [b_bid_number]
+  parent_bid_number: [b_bid_number_parent]
+  title: [b_category_name, bd_category_name]          # GeM cuts this one at about 100 characters
+  description: [bd_category_name, b_category_name]    # full item list
+  department: [ba_official_details_deptName]
+  ministry: [ba_official_details_minName]
+  start: [final_start_date_sort]
+  end: [final_end_date_sort]
+  quantity: [b_total_quantity]
+  bid_type: [b_bid_type]
+  eval_type: [b_eval_type]
+  status: [b_status]
+  buyer_status: [b_buyer_status]
+
+# GeM writes these times with a trailing "Z" (UTC) but they are Indian time.
+time_zone: Asia/Kolkata
+
+buyer_stages: [Not evaluated, Technical evaluation, Financial evaluation, Bid award]
+cancelled_status: [3, 5]
+
+# Document link by bid type, as the page's own script builds it
+document_paths:
+  bid: /showbidDocument/{id}
+  reverse_auction: /showradocumentPdf/{id}        # b_bid_type 2
+  ra_schedules: /list-ra-schedules/{id}           # b_bid_type 2 with b_eval_type above 0
+  direct_ra: /showdirectradocumentPdf/{id}        # b_bid_type 5
+
+# Used only when the JSON reply cannot be read
+dom:
+  ready: "#bidCard .card"
+  card: "#bidCard .card"
+  bid_link: ".bid_no a.bid_no_hover"              # a reverse auction has two: parent bid, then RA
+  items: ".card-body .col-md-4 .row:nth-of-type(1)"
+  items_full_attr: data-content                   # full item list sits in the hover popover
+  quantity: ".card-body .col-md-4 .row:nth-of-type(2)"
+  department: ".card-body .col-md-5 .row:nth-of-type(2)"   # ministry <br> department
+  start: ".start_date"
+  end: ".end_date"
+  date_format: "%d-%m-%Y %I:%M %p"
+  total: ".totalRecord"
+  search_input: "#searchBid"
+  search_button: "#searchBidRA"
+  next_page: "#light-pagination a.next"
+
+# Signs that GeM or its firewall refused the visit. The run stops on the first one.
+block:
+  statuses: [401, 403, 429]
+  captcha:
+    - "captcha"
+    - "verify you are human"
+    - "are you a robot"
+    - "what code is in the image"
+  refused:
+    - "request rejected"
+    - "the requested url was rejected"
+    - "your support id is"
+    - "access denied"
+    - "radware bot manager"
+
+# Files linked from a bid PDF that are worth reading (buyer terms, specification, RFP), and links to skip:
+# GeM's general terms are attached to every bid, so reading them would give the same words for all.
+pdf_links: documentdownload|slafds|uploaded_documents
+pdf_links_skip: gtc|downloadOmppdfile|\.csv$|\.xlsx?$
+pdf_links_max: 3
+
+# Bids whose listing text says little about scope. Only these get their PDF read when SCAN_PDF_SPECS=true.
+pdf_candidates: >-
+  \b(custom\s+bid|cyber|security|software|information\s+technology|it\s+(?:services|infrastructure|audit)|audit|cloud|data\s+cent(?:re|er)|network|firewall|soc|siem|application|system\s+integrat\w*|consult\w*|digital|crypto\w*|quantum|licen[cs]e)\b

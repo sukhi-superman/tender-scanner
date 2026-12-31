@@ -1,0 +1,142 @@
+{
+ "status": 1,
+ "code": 200,
+ "message": "Success",
+ "response": {
+  "response": {
+   "numFound": 3,
+   "start": 0,
+   "docs": [
+    {
+     "id": "10381709",
+     "b_id": [
+      10381709
+     ],
+     "b_bid_number": [
+      "GEM/2026/R/799313"
+     ],
+     "b_bid_number_parent": [
+      "GEM/2026/B/8349322"
+     ],
+     "b_category_name": [
+      "Pulverizer"
+     ],
+     "bd_category_name": [
+      "Pulverizer"
+     ],
+     "ba_official_details_deptName": [
+      "Central Armed Police Forces"
+     ],
+     "ba_official_details_minName": [
+      "Ministry of Home Affairs"
+     ],
+     "final_start_date_sort": [
+      "2027-01-01T19:00:00Z"
+     ],
+     "final_end_date_sort": [
+      "2027-01-02T19:00:00Z"
+     ],
+     "b_total_quantity": [
+      5
+     ],
+     "b_bid_type": [
+      2
+     ],
+     "b_eval_type": [
+      0
+     ],
+     "b_status": [
+      1
+     ],
+     "b_buyer_status": [
+      0
+     ]
+    },
+    {
+     "id": "10390001",
+     "b_id": [
+      10390001
+     ],
+     "b_bid_number": [
+      "GEM/2026/B/8460001"
+     ],
+     "b_category_name": [
+      "Custom Bid for Services - Software application audit"
+     ],
+     "bd_category_name": [
+      "Custom Bid for Services - Software application audit"
+     ],
+     "ba_official_details_deptName": [
+      "Example Department"
+     ],
+     "ba_official_details_minName": [
+      "Example Ministry"
+     ],
+     "final_start_date_sort": [
+      "2026-12-31T10:00:00Z"
+     ],
+     "final_end_date_sort": [
+      "2027-01-20T10:00:00Z"
+     ],
+     "b_total_quantity": [
+      1
+     ],
+     "b_bid_type": [
+      1
+     ],
+     "b_eval_type": [
+      0
+     ],
+     "b_status": [
+      1
+     ],
+     "b_buyer_status": [
+      0
+     ]
+    },
+    {
+     "id": "10113500",
+     "b_id": [
+      10113500
+     ],
+     "b_bid_number": [
+      "GEM/2026/B/8228455"
+     ],
+     "b_category_name": [
+      "SBoM Analysis Tool-3 year license"
+     ],
+     "bd_category_name": [
+      "SBoM Analysis Tool-3 year license"
+     ],
+     "ba_official_details_deptName": [
+      "Standardisation Testing and Quality Certification"
+     ],
+     "final_start_date_sort": [
+      "2026-11-30T13:01:53Z"
+     ],
+     "final_end_date_sort": [
+      "2027-01-07T17:00:00Z"
+     ],
+     "b_total_quantity": [
+      3
+     ],
+     "b_bid_type": [
+      1
+     ],
+     "b_eval_type": [
+      0
+     ],
+     "b_status": [
+      1
+     ],
+     "b_buyer_status": [
+      0
+     ],
+     "ba_official_details_minName": [
+      "Ministry of Electronics and Information Technology"
+     ]
+    }
+   ]
+  }
+ }
+}

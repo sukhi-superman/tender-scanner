@@ -1,0 +1,265 @@
+{
+ "status": 1,
+ "code": 200,
+ "message": "Success",
+ "response": {
+  "response": {
+   "numFound": 6,
+   "start": 0,
+   "docs": [
+    {
+     "id": "10356658",
+     "b_id": [
+      10356658
+     ],
+     "b_bid_number": [
+      "GEM/2026/B/8439200"
+     ],
+     "b_category_name": [
+      "PIPE WRENCH (HW-634.11) -- ITEM AS PER DRG. 21202756090 REV. 00 WITH MATL. AS PER CBOM 21202756090, "
+     ],
+     "bd_category_name": [
+      "PIPE WRENCH (HW-634.11) -- ITEM AS PER DRG. 21202756090 REV. 00 WITH MATL. AS PER CBOM 21202756090, PIPE WRENCH (HW-634.12) -- ITEM AS PER DRG. 21202756110 REV. 00 WITH MATL. AS PER CBOM 21202756110 RE"
+     ],
+     "ba_official_details_deptName": [
+      "Department of Heavy Industry"
+     ],
+     "final_start_date_sort": [
+      "2026-12-25T11:37:22Z"
+     ],
+     "final_end_date_sort": [
+      "2027-01-04T12:00:00Z"
+     ],
+     "b_total_quantity": [
+      2
+     ],
+     "b_bid_type": [
+      1
+     ],
+     "b_eval_type": [
+      1
+     ],
+     "b_status": [
+      1
+     ],
+     "b_buyer_status": [
+      0
+     ],
+     "ba_official_details_minName": [
+      "Ministry of Heavy Industries and Public Enterprises"
+     ]
+    },
+    {
+     "id": "10359635",
+     "b_id": [
+      10359635
+     ],
+     "b_bid_number": [
+      "GEM/2026/B/8441648"
+     ],
+     "b_category_name": [
+      "ASSEMBLY SUPPORT HW 605.06 FULLY M CD AS PER DRG.21203756200 REV.01 WITH MATL. AS PER CBOM 21203756"
+     ],
+     "bd_category_name": [
+      "ASSEMBLY SUPPORT HW 605.06 FULLY M CD AS PER DRG.21203756200 REV.01 WITH MATL. AS PER CBOM 21203756200 REV.01"
+     ],
+     "ba_official_details_deptName": [
+      "Department of Heavy Industry"
+     ],
+     "final_start_date_sort": [
+      "2026-12-26T15:38:23Z"
+     ],
+     "final_end_date_sort": [
+      "2027-01-05T16:00:00Z"
+     ],
+     "b_total_quantity": [
+      100
+     ],
+     "b_bid_type": [
+      1
+     ],
+     "b_eval_type": [
+      1
+     ],
+     "b_status": [
+      1
+     ],
+     "b_buyer_status": [
+      0
+     ],
+     "ba_official_details_minName": [
+      "Ministry of Heavy Industries and Public Enterprises"
+     ]
+    },
+    {
+     "id": "10363800",
+     "b_id": [
+      10363800
+     ],
+     "b_bid_number": [
+      "GEM/2026/B/8445029"
+     ],
+     "b_category_name": [
+      "TIE ROD HW165.88 FULLY M CD AS PER DRG.31203718800 REV.00 WITH MATL. AS PER CBOM 31203718800 REV.00"
+     ],
+     "bd_category_name": [
+      "ELONGATION HW602.16 FULLY M CD AS PER DRG.31201056160 REV.00 WITH MATL. AS PER CBOM 31201056160 REV.00, ELONGATION L 205 HW602.17 FULLY M CD AS PER DRG.31201056170 REV.00 WITH MATL. AS PER CBOM 31201056170 REV.00"
+     ],
+     "ba_official_details_deptName": [
+      "Department of Heavy Industry"
+     ],
+     "final_start_date_sort": [
+      "2026-12-28T15:50:13Z"
+     ],
+     "final_end_date_sort": [
+      "2027-01-07T16:00:00Z"
+     ],
+     "b_total_quantity": [
+      243
+     ],
+     "b_bid_type": [
+      1
+     ],
+     "b_eval_type": [
+      1
+     ],
+     "b_status": [
+      1
+     ],
+     "b_buyer_status": [
+      0
+     ],
+     "ba_official_details_minName": [
+      "Ministry of Heavy Industries and Public Enterprises"
+     ]
+    },
+    {
+     "id": "10364653",
+     "b_id": [
+      10364653
+     ],
+     "b_bid_number": [
+      "GEM/2026/B/8445782"
+     ],
+     "b_category_name": [
+      "ASSEMBLY SUPPORT HW605.09 FULLY MCD AS PER DRG.21203756300 REV.01 WITH MATL. AS PER CBOM 2120375630"
+     ],
+     "bd_category_name": [
+      "ASSEMBLY SUPPORT HW605.09 FULLY MCD AS PER DRG.21203756300 REV.01 WITH MATL. AS PER CBOM 21203756300 REV.02, BRACKET HW605.36 FULLY MCD AS PER DRG.21203756500 REV.01 WITH MATL. AS PER CBOM 21203756500 REV.01"
+     ],
+     "ba_official_details_deptName": [
+      "Department of Heavy Industry"
+     ],
+     "final_start_date_sort": [
+      "2026-12-28T16:53:27Z"
+     ],
+     "final_end_date_sort": [
+      "2027-01-07T17:00:00Z"
+     ],
+     "b_total_quantity": [
+      45
+     ],
+     "b_bid_type": [
+      1
+     ],
+     "b_eval_type": [
+      1
+     ],
+     "b_status": [
+      1
+     ],
+     "b_buyer_status": [
+      0
+     ],
+     "ba_official_details_minName": [
+      "Ministry of Heavy Industries and Public Enterprises"
+     ]
+    },
+    {
+     "id": "10369229",
+     "b_id": [
+      10369229
+     ],
+     "b_bid_number": [
+      "GEM/2026/B/8449740"
+     ],
+     "b_category_name": [
+      "SHAFT HW602.01 FULLY MCD AS PER DRG.11201058100 REV.01 WITH MATL. AS PER CBOM 11201058100 REV.01, TU"
+     ],
+     "bd_category_name": [
+      "SHAFT HW602.01 FULLY MCD AS PER DRG.11201058100 REV.01 WITH MATL. AS PER CBOM 11201058100 REV.01, TURNING PEDESTAL HW609.01 FULLY MCD ITEM AS PER DRG. 21205256100 REV.00 WITH MATL. AS PER CBOM 21205256100 REV.00"
+     ],
+     "ba_official_details_deptName": [
+      "Department of Heavy Industry"
+     ],
+     "final_start_date_sort": [
+      "2026-12-29T15:17:25Z"
+     ],
+     "final_end_date_sort": [
+      "2027-01-08T16:00:00Z"
+     ],
+     "b_total_quantity": [
+      20
+     ],
+     "b_bid_type": [
+      1
+     ],
+     "b_eval_type": [
+      1
+     ],
+     "b_status": [
+      1
+     ],
+     "b_buyer_status": [
+      0
+     ],
+     "ba_official_details_minName": [
+      "Ministry of Heavy Industries and Public Enterprises"
+     ]
+    },
+    {
+     "id": "10380389",
+     "b_id": [
+      10380389
+     ],
+     "b_bid_number": [
+      "GEM/2026/B/8459568"
+     ],
+     "b_category_name": [
+      "CONNECTION PIECE (HW-399.309) -- ITEM AS PER DRG. 01183258210 REV. 00 WITH MATL. AS PER CBOM 011832"
+     ],
+     "bd_category_name": [
+      "CONNECTION PIECE (HW-399.309) -- ITEM AS PER DRG. 01183258210 REV. 00 WITH MATL. AS PER CBOM 01183258"
+     ],
+     "ba_official_details_deptName": [
+      "Department of Heavy Industry"
+     ],
+     "final_start_date_sort": [
+      "2026-12-31T15:50:18Z"
+     ],
+     "final_end_date_sort": [
+      "2027-01-11T16:00:00Z"
+     ],
+     "b_total_quantity": [
+      20
+     ],
+     "b_bid_type": [
+      1
+     ],
+     "b_eval_type": [
+      0
+     ],
+     "b_status": [
+      1
+     ],
+     "b_buyer_status": [
+      0
+     ],
+     "ba_official_details_minName": [
+      "Ministry of Heavy Industries and Public Enterprises"
+     ]
+    }
+   ]
+  }
+ }
+}

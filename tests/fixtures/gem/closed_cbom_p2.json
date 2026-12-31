@@ -1,0 +1,187 @@
+{
+ "status": 1,
+ "code": 200,
+ "message": "Success",
+ "response": {
+  "response": {
+   "numFound": 14,
+   "start": 0,
+   "docs": [
+    {
+     "id": "10214233",
+     "b_id": [
+      10214233
+     ],
+     "b_bid_number": [
+      "GEM/2026/R/776817"
+     ],
+     "b_category_name": [
+      "\" 1.   -W90310713544-NTPC-CROSS OVER PIPE 800MW: SCOPE OF SUPPLY SHALL BE AS PER DRG. & CBOM NO 01"
+     ],
+     "bd_category_name": [
+      "\" 1.   -W90310713544-NTPC-CROSS OVER PIPE 800MW: SCOPE OF SUPPLY SHALL BE AS PER DRG. & CBOM NO 0107133"
+     ],
+     "ba_official_details_deptName": [
+      "Department of Heavy Industry"
+     ],
+     "final_start_date_sort": [
+      "2026-11-26T18:00:00Z"
+     ],
+     "final_end_date_sort": [
+      "2026-11-27T18:09:10Z"
+     ],
+     "b_total_quantity": [
+      1
+     ],
+     "b_bid_type": [
+      2
+     ],
+     "b_eval_type": [
+      0
+     ],
+     "b_status": [
+      1
+     ],
+     "b_buyer_status": [
+      2
+     ],
+     "ba_official_details_minName": [
+      "Ministry of Heavy Industries and Public Enterprises"
+     ],
+     "b_bid_number_parent": [
+      "GEM/2026/B/7742267"
+     ]
+    },
+    {
+     "id": "10238533",
+     "b_id": [
+      10238533
+     ],
+     "b_bid_number": [
+      "GEM/2026/B/8336498"
+     ],
+     "b_category_name": [
+      "FULLY FINISHED JOURNAL BEARING DIA 250 MM X 180 MM AS PER CBOM 01160418000 AND DRAWINGS / STANDARDS"
+     ],
+     "bd_category_name": [
+      "FULLY FINISHED JOURNAL BEARING DIA 250 MM X 180 MM AS PER CBOM 01160418000 AND DRAWINGS / STANDARDS, FULLY FINISHED COMBINED THRUST AND JOURNAL BEARING DIA 315 MM X 290 MM AS PER CBOM 01170318000"
+     ],
+     "ba_official_details_deptName": [
+      "Department of Heavy Industry"
+     ],
+     "final_start_date_sort": [
+      "2026-12-01T13:59:51Z"
+     ],
+     "final_end_date_sort": [
+      "2026-12-28T14:00:00Z"
+     ],
+     "b_total_quantity": [
+      12
+     ],
+     "b_bid_type": [
+      1
+     ],
+     "b_eval_type": [
+      1
+     ],
+     "b_status": [
+      1
+     ],
+     "b_buyer_status": [
+      1
+     ],
+     "ba_official_details_minName": [
+      "Ministry of Heavy Industries and Public Enterprises"
+     ]
+    },
+    {
+     "id": "10238602",
+     "b_id": [
+      10238602
+     ],
+     "b_bid_number": [
+      "GEM/2026/R/780386"
+     ],
+     "b_category_name": [
+      "CONNECTION PIECE (HW-399.309) -- ITEM AS PER DRG. 01183258210 REV. 00 WITH MATL. AS PER CBOM 011832"
+     ],
+     "bd_category_name": [
+      "CONNECTION PIECE (HW-399.309) -- ITEM AS PER DRG. 01183258210 REV. 00 WITH MATL. AS PER CBOM 01183258"
+     ],
+     "ba_official_details_deptName": [
+      "Department of Heavy Industry"
+     ],
+     "final_start_date_sort": [
+      "2026-12-02T14:00:00Z"
+     ],
+     "final_end_date_sort": [
+      "2026-12-03T14:00:00Z"
+     ],
+     "b_total_quantity": [
+      20
+     ],
+     "b_bid_type": [
+      2
+     ],
+     "b_eval_type": [
+      0
+     ],
+     "b_status": [
+      1
+     ],
+     "b_buyer_status": [
+      0
+     ],
+     "ba_official_details_minName": [
+      "Ministry of Heavy Industries and Public Enterprises"
+     ],
+     "b_bid_number_parent": [
+      "GEM/2026/B/8248711"
+     ]
+    },
+    {
+     "id": "10336872",
+     "b_id": [
+      10336872
+     ],
+     "b_bid_number": [
+      "GEM/2026/B/8421819"
+     ],
+     "b_category_name": [
+      "WRENCH (HW-263.55) -- FULLY M/CD ITEM AS PER DRG. 21060118530 REV. 02 WITH MATL. AS PER CBOM 210601"
+     ],
+     "bd_category_name": [
+      "WRENCH (HW-263.55) -- FULLY M/CD ITEM AS PER DRG. 21060118530 REV. 02 WITH MATL. AS PER CBOM 21060118"
+     ],
+     "ba_official_details_deptName": [
+      "Department of Heavy Industry"
+     ],
+     "final_start_date_sort": [
+      "2026-12-21T17:08:17Z"
+     ],
+     "final_end_date_sort": [
+      "2026-12-31T18:00:00Z"
+     ],
+     "b_total_quantity": [
+      1
+     ],
+     "b_bid_type": [
+      1
+     ],
+     "b_eval_type": [
+      0
+     ],
+     "b_status": [
+      1
+     ],
+     "b_buyer_status": [
+      0
+     ],
+     "ba_official_details_minName": [
+      "Ministry of Heavy Industries and Public Enterprises"
+     ]
+    }
+   ]
+  }
+ }
+}

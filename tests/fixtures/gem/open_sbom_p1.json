@@ -1,0 +1,97 @@
+{
+ "status": 1,
+ "code": 200,
+ "message": "Success",
+ "response": {
+  "response": {
+   "numFound": 2,
+   "start": 0,
+   "docs": [
+    {
+     "id": "10113500",
+     "b_id": [
+      10113500
+     ],
+     "b_bid_number": [
+      "GEM/2026/B/8228455"
+     ],
+     "b_category_name": [
+      "SBoM Analysis Tool-3 year license"
+     ],
+     "bd_category_name": [
+      "SBoM Analysis Tool-3 year license"
+     ],
+     "ba_official_details_deptName": [
+      "Standardisation Testing and Quality Certification"
+     ],
+     "final_start_date_sort": [
+      "2026-11-30T13:01:53Z"
+     ],
+     "final_end_date_sort": [
+      "2027-01-07T17:00:00Z"
+     ],
+     "b_total_quantity": [
+      3
+     ],
+     "b_bid_type": [
+      1
+     ],
+     "b_eval_type": [
+      0
+     ],
+     "b_status": [
+      1
+     ],
+     "b_buyer_status": [
+      0
+     ],
+     "ba_official_details_minName": [
+      "Ministry of Electronics and Information Technology"
+     ]
+    },
+    {
+     "id": "10348602",
+     "b_id": [
+      10348602
+     ],
+     "b_bid_number": [
+      "GEM/2026/B/8432087"
+     ],
+     "b_category_name": [
+      "SD WAN CPE edge device dual SIM, SD WAN Hub device VPN termination, HA, SD WAN Controller Orchestrato"
+     ],
+     "bd_category_name": [
+      "SD WAN CPE edge device dual SIM, SD WAN Hub device VPN termination, HA, SD WAN Controller Orchestrator licence, Health monitoring software platform licence, CCTV Health Monitoring Server, Data Diode, Installation, integration and commissioning at Police Stations, DC and DR installation, DC DR replication setup and DR drill, Training and documentation, HBOM SBOM preparation and submission, 24x7 NOC monitoring service for 06 years, WhatsApp alert integration for 06 years, SMS alert integration for 06 years, Annual VAPT by CERT In empanelled auditor for 06 years, SIM connectivity Data charges for 06 years, Comprehensive AMC for the complete solution for 05 years"
+     ],
+     "ba_official_details_deptName": [
+      "Central Police Organisation"
+     ],
+     "final_start_date_sort": [
+      "2026-12-23T17:24:37Z"
+     ],
+     "final_end_date_sort": [
+      "2027-02-01T10:00:00Z"
+     ],
+     "b_total_quantity": [
+      466
+     ],
+     "b_bid_type": [
+      1
+     ],
+     "b_eval_type": [
+      0
+     ],
+     "b_status": [
+      1
+     ],
+     "b_buyer_status": [
+      0
+     ],
+     "ba_official_details_minName": [
+      "Ministry of Home Affairs"
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,150 @@
+{
+ "runs": [
+  {
+   "run_id": "20261231-190000",
+   "started_at": "2026-12-31T19:00:00+05:30",
+   "mode": "snapshot",
+   "finished_at": "2026-12-31T19:00:00+05:30",
+   "status": "ok",
+   "error": null,
+   "matches_found": 35,
+   "new_tenders": 35,
+   "coverage_report": {
+    "pages_scraped": 204,
+    "active_bids_reported": 45143,
+    "active_bids_parsed": 237,
+    "closed_bids_parsed": 1685,
+    "lookback_days": 90,
+    "cutoff_date": "2026-10-02",
+    "within_cutoff_count": 35,
+    "lookback_from": "2026-10-02",
+    "lookback_complete": true,
+    "blocked": false,
+    "captcha": false,
+    "block_reason": null,
+    "dom_fallback_pages": 0,
+    "pdfs_scanned": 0,
+    "pdfs_failed": 0,
+    "rejected_records": 0,
+    "searches": [
+     {
+      "query": "SBOM",
+      "scope": "open",
+      "reported": 2,
+      "parsed": 2,
+      "complete": true
+     },
+     {
+      "query": "CBOM",
+      "scope": "open",
+      "reported": 6,
+      "parsed": 6,
+      "complete": true
+     },
+     {
+      "query": "AIBOM",
+      "scope": "open",
+      "reported": 0,
+      "parsed": 0,
+      "complete": true
+     },
+     {
+      "query": "QBOM",
+      "scope": "open",
+      "reported": 0,
+      "parsed": 0,
+      "complete": true
+     },
+     {
+      "query": "HBOM",
+      "scope": "open",
+      "reported": 1,
+      "parsed": 1,
+      "complete": true
+     },
+     {
+      "query": "chain",
+      "scope": "open",
+      "reported": 221,
+      "parsed": 221,
+      "complete": true
+     },
+     {
+      "query": "PQC",
+      "scope": "open",
+      "reported": 0,
+      "parsed": 0,
+      "complete": true
+     },
+     {
+      "query": "quantum",
+      "scope": "open",
+      "reported": 7,
+      "parsed": 7,
+      "complete": true
+     },
+     {
+      "query": "SBOM",
+      "scope": "closed",
+      "reported": 1,
+      "parsed": 1,
+      "complete": true
+     },
+     {
+      "query": "CBOM",
+      "scope": "closed",
+      "reported": 14,
+      "parsed": 14,
+      "complete": true
+     },
+     {
+      "query": "AIBOM",
+      "scope": "closed",
+      "reported": 0,
+      "parsed": 0,
+      "complete": true
+     },
+     {
+      "query": "QBOM",
+      "scope": "closed",
+      "reported": 0,
+      "parsed": 0,
+      "complete": true
+     },
+     {
+      "query": "HBOM",
+      "scope": "closed",
+      "reported": 0,
+      "parsed": 0,
+      "complete": true
+     },
+     {
+      "query": "chain",
+      "scope": "closed",
+      "reported": 1627,
+      "parsed": 1627,
+      "complete": true
+     },
+     {
+      "query": "PQC",
+      "scope": "closed",
+      "reported": 10,
+      "parsed": 10,
+      "complete": true
+     },
+     {
+      "query": "quantum",
+      "scope": "closed",
+      "reported": 33,
+      "parsed": 33,
+      "complete": true
+     }
+    ],
+    "notes": [
+     "Collected by hand on 31 December 2026 with the same searches the scanner runs. A bid found by two searches is counted twice in the totals above."
+    ],
+    "searches_complete": true
+   }
+  }
+ ]
+}
