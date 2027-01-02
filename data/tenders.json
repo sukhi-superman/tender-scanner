@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T02:29:42+05:30",
+ "generated_at": "2027-01-02T18:04:33+05:30",
  "keywords": [
   {
    "key": "SBOM",
@@ -228,7 +228,7 @@
    "parent_bid_number": null,
    "bid_start_date": "2026-12-26T15:38:23+05:30",
    "bid_end_date": "2027-01-05T16:00:00+05:30",
-   "status": "active",
+   "status": "expiring",
    "gem_stage": "Not evaluated",
    "matched_keywords": [
     "CBOM"

@@ -1,6 +1,37 @@
 {
  "runs": [
   {
+   "run_id": "20270102-180321",
+   "started_at": "2027-01-02T18:03:21+05:30",
+   "mode": "live",
+   "finished_at": "2027-01-02T18:04:33+05:30",
+   "status": "failed",
+   "error": "could not open the bid listing: Page.goto: net::ERR_CONNECTION_REFUSED at https://bidplus.gem.gov.in/all-bids",
+   "matches_found": 35,
+   "new_tenders": 0,
+   "coverage_report": {
+    "pages_scraped": 0,
+    "active_bids_reported": null,
+    "active_bids_parsed": 0,
+    "closed_bids_parsed": 0,
+    "lookback_days": 90,
+    "cutoff_date": "2026-10-04",
+    "within_cutoff_count": 35,
+    "lookback_from": null,
+    "lookback_complete": null,
+    "blocked": false,
+    "captcha": false,
+    "block_reason": null,
+    "dom_fallback_pages": 0,
+    "pdfs_scanned": 0,
+    "pdfs_failed": 0,
+    "rejected_records": 0,
+    "searches": [],
+    "notes": [],
+    "searches_complete": false
+   }
+  },
+  {
    "run_id": "20270102-022832",
    "started_at": "2027-01-02T02:28:32+05:30",
    "mode": "live",
